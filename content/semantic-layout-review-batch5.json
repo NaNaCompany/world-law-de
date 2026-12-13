@@ -1,0 +1,413 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed",
+  "reviewedAt": "2026-12-13T15:19:07.304622+00:00",
+  "renderer": "de-xml-text-structure-v2",
+  "sourceQueueSha256": "f67512949dcc400319654897d7ab77bf5769d9d0b3e94835bdd28d9bc10d2eda",
+  "casesReviewed": 22,
+  "decisionCounts": {
+    "retain": 9,
+    "omit-table": 11,
+    "omit-formula": 2
+  },
+  "sourceRecordsReviewed": 11,
+  "sourceDocuments": [
+    {
+      "id": "de-gii-di-tass-aprv-20260506175709-6d00de647fd7",
+      "sourceSlug": "di_tass-aprv",
+      "sourceSha256": "6d00de647fd7b9bc5ed556cd3d9ae3745e406cef05c3bab35de70b7663df1054",
+      "sourceTreeSha256": "15961978eb2b713a5dbe7e6ff73a78336a1b63fc73dccd7af953fe85a58f906d",
+      "decisions": [
+        {
+          "case": 1,
+          "sourceSlug": "di_tass-aprv",
+          "sourceSha256": "6d00de647fd7b9bc5ed556cd3d9ae3745e406cef05c3bab35de70b7663df1054",
+          "sourceXPath": "/dokumente/norm[25]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "d40cd74b0634ec34f5e467715fabce3315a8e9a9f14a666f4455d937e1422eee",
+          "characters": 1013,
+          "id": "de-gii-di-tass-aprv-20260506175709-6d00de647fd7",
+          "sourcePosition": "/dokumente/children/48/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "55da9ad6fd6a5ce4c0f52343c6898ae3cbd30277f8766b47eff355ece816898a",
+          "sourceTreeSha256": "15961978eb2b713a5dbe7e6ff73a78336a1b63fc73dccd7af953fe85a58f906d",
+          "decision": "retain",
+          "reason": "Plain textual certificate/signature fields, numbered reporting fields with literal units, or sequential section/paragraph headings. Dotted fill-in fields, side-by-side date/signature labels and literal unit exponents alone are not a table or a displayed equation."
+        },
+        {
+          "case": 2,
+          "sourceSlug": "di_tass-aprv",
+          "sourceSha256": "6d00de647fd7b9bc5ed556cd3d9ae3745e406cef05c3bab35de70b7663df1054",
+          "sourceXPath": "/dokumente/norm[26]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "eb9512315b9e8a407db5477c7b3cb5c0d98930447f61c505625dfaf126d4be08",
+          "characters": 1043,
+          "id": "de-gii-di-tass-aprv-20260506175709-6d00de647fd7",
+          "sourcePosition": "/dokumente/children/50/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "35be1d1585afc66021939564779143a681a37cd8bdc9e9b2829a94d532c2f81d",
+          "sourceTreeSha256": "15961978eb2b713a5dbe7e6ff73a78336a1b63fc73dccd7af953fe85a58f906d",
+          "decision": "retain",
+          "reason": "Plain textual certificate/signature fields, numbered reporting fields with literal units, or sequential section/paragraph headings. Dotted fill-in fields, side-by-side date/signature labels and literal unit exponents alone are not a table or a displayed equation."
+        },
+        {
+          "case": 3,
+          "sourceSlug": "di_tass-aprv",
+          "sourceSha256": "6d00de647fd7b9bc5ed556cd3d9ae3745e406cef05c3bab35de70b7663df1054",
+          "sourceXPath": "/dokumente/norm[27]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "858c051a077987b01199b21178380e2b85f2d8d625e58c9ca35f3445eb6248f4",
+          "characters": 671,
+          "id": "de-gii-di-tass-aprv-20260506175709-6d00de647fd7",
+          "sourcePosition": "/dokumente/children/52/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "4eab7e40c059a99db35e630e6e7862d0da0afc3bb1111b6f34b76898749b3f94",
+          "sourceTreeSha256": "15961978eb2b713a5dbe7e6ff73a78336a1b63fc73dccd7af953fe85a58f906d",
+          "decision": "retain",
+          "reason": "Plain textual certificate/signature fields, numbered reporting fields with literal units, or sequential section/paragraph headings. Dotted fill-in fields, side-by-side date/signature labels and literal unit exponents alone are not a table or a displayed equation."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-ebo-20261106215507-77181db639ef",
+      "sourceSlug": "ebo",
+      "sourceSha256": "77181db639ef10e135b9c641390f7422a63c4734fa16858e08dd5bee62f949da",
+      "sourceTreeSha256": "9f47601a9cd63a3db02a7a3ab5293b25a8d9ffd46ef099ce07f5ce3530ead11d",
+      "decisions": [
+        {
+          "case": 4,
+          "sourceSlug": "ebo",
+          "sourceSha256": "77181db639ef10e135b9c641390f7422a63c4734fa16858e08dd5bee62f949da",
+          "sourceXPath": "/dokumente/norm[26]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "ebc4953287ce6ccf091be341958e52d0ea7cb05e5d3c480890711d2e4a696622",
+          "characters": 144,
+          "id": "de-gii-ebo-20261106215507-77181db639ef",
+          "sourcePosition": "/dokumente/children/50/children/1/children/0/children/0/children/0/children/2",
+          "subtreeSha256": "02ddf6b830df6a76bb85eab907509018d2b3feed99b3882ef698768b15d30727",
+          "sourceTreeSha256": "9f47601a9cd63a3db02a7a3ab5293b25a8d9ffd46ef099ce07f5ce3530ead11d",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including text within that layout, omitted; adjacent text outside it retained. Case22 contains a labelled examination-area/grade table even without a drawn grid."
+        },
+        {
+          "case": 5,
+          "sourceSlug": "ebo",
+          "sourceSha256": "77181db639ef10e135b9c641390f7422a63c4734fa16858e08dd5bee62f949da",
+          "sourceXPath": "/dokumente/norm[40]/textdaten[1]/text[1]/Content[1]/P[4]/pre[1]",
+          "preTextSha256": "46e4663881cd0441604b353f7266db93a41f1ac926aac843621c77ee35b7ae12",
+          "characters": 49,
+          "id": "de-gii-ebo-20261106215507-77181db639ef",
+          "sourcePosition": "/dokumente/children/78/children/1/children/0/children/0/children/3/children/2",
+          "subtreeSha256": "37b0b5c30e298d2d6b96d0c33274c08cb5d026a37ce72a988c237e35ea995f3a",
+          "sourceTreeSha256": "9f47601a9cd63a3db02a7a3ab5293b25a8d9ffd46ef099ce07f5ce3530ead11d",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including text within that layout, omitted; adjacent text outside it retained. Case22 contains a labelled examination-area/grade table even without a drawn grid."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-eg-pkhvv-20260506175931-69bb4d5f2225",
+      "sourceSlug": "eg-pkhvv",
+      "sourceSha256": "69bb4d5f2225c90208c6fa9999c33ee3f9bfafc74f3060d3186e1b87635c7254",
+      "sourceTreeSha256": "831a00640198c4032ae7e1330aabfabc57e5992940a8d734a6561d819d4aee97",
+      "decisions": [
+        {
+          "case": 6,
+          "sourceSlug": "eg-pkhvv",
+          "sourceSha256": "69bb4d5f2225c90208c6fa9999c33ee3f9bfafc74f3060d3186e1b87635c7254",
+          "sourceXPath": "/dokumente/norm[6]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "e005952c134a0d01f2c0a23143abef47702fb350a488856c29f32557f5d8e04f",
+          "characters": 6479,
+          "id": "de-gii-eg-pkhvv-20260506175931-69bb4d5f2225",
+          "sourcePosition": "/dokumente/children/10/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "a428a9f5d7070b505bb7e6ed16459acb82e3765ecbd7923379cf3a4bfcc8290d",
+          "sourceTreeSha256": "831a00640198c4032ae7e1330aabfabc57e5992940a8d734a6561d819d4aee97",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including text within that layout, omitted; adjacent text outside it retained. Case22 contains a labelled examination-area/grade table even without a drawn grid."
+        },
+        {
+          "case": 7,
+          "sourceSlug": "eg-pkhvv",
+          "sourceSha256": "69bb4d5f2225c90208c6fa9999c33ee3f9bfafc74f3060d3186e1b87635c7254",
+          "sourceXPath": "/dokumente/norm[7]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "3a639ebcc3efeda570ad824573f4431d786696d3f9ce47b43f4349aeb9c3d8d0",
+          "characters": 17486,
+          "id": "de-gii-eg-pkhvv-20260506175931-69bb4d5f2225",
+          "sourcePosition": "/dokumente/children/12/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "73a9a711fdb630ea76ce76b0201a84c54031a8c563f9a1154cfd5a694dcd3cf5",
+          "sourceTreeSha256": "831a00640198c4032ae7e1330aabfabc57e5992940a8d734a6561d819d4aee97",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including text within that layout, omitted; adjacent text outside it retained. Case22 contains a labelled examination-area/grade table even without a drawn grid."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-eltsv-20260506174800-be98fb8e3c37",
+      "sourceSlug": "eltsv",
+      "sourceSha256": "be98fb8e3c377f33d696b84aaae93f32ba36a9b419a37ef8ba83db637b9e60a3",
+      "sourceTreeSha256": "1058fd2aa5a75beff910c1435d5c4c67b94c77048a5fe86ca76eb5eb8684da79",
+      "decisions": [
+        {
+          "case": 8,
+          "sourceSlug": "eltsv",
+          "sourceSha256": "be98fb8e3c377f33d696b84aaae93f32ba36a9b419a37ef8ba83db637b9e60a3",
+          "sourceXPath": "/dokumente/norm[9]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "d18be1d1f3e24259b617032657dfe76bae2c2eebe010ccc46095478d284e3f6b",
+          "characters": 1560,
+          "id": "de-gii-eltsv-20260506174800-be98fb8e3c37",
+          "sourcePosition": "/dokumente/children/16/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "6ac3a9318d210ce98a9ffe8fc895d7263d6b20166b0438909e620e1a0bac0580",
+          "sourceTreeSha256": "1058fd2aa5a75beff910c1435d5c4c67b94c77048a5fe86ca76eb5eb8684da79",
+          "decision": "retain",
+          "reason": "Plain textual certificate/signature fields, numbered reporting fields with literal units, or sequential section/paragraph headings. Dotted fill-in fields, side-by-side date/signature labels and literal unit exponents alone are not a table or a displayed equation."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-emslotsv-2003-20260506180007-eb848798ae4e",
+      "sourceSlug": "emslotsv_2003",
+      "sourceSha256": "eb848798ae4e4bf33d35c3654344de78ae4a19889b53a6bae411053e66e4817e",
+      "sourceTreeSha256": "c1781ff31fe9ba77473631660de8eb65847c723eabd0fdbf2b420785813bcdb5",
+      "decisions": [
+        {
+          "case": 9,
+          "sourceSlug": "emslotsv_2003",
+          "sourceSha256": "eb848798ae4e4bf33d35c3654344de78ae4a19889b53a6bae411053e66e4817e",
+          "sourceXPath": "/dokumente/norm[24]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "4cdad6a9cb31ac1ba13919e1c65d99266ec73f2e61ed8895ee9b261b744d86d3",
+          "characters": 5504,
+          "id": "de-gii-emslotsv-2003-20260506180007-eb848798ae4e",
+          "sourcePosition": "/dokumente/children/46/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "cb4f5d037b17f69d0b2c29f18c3ede293af5343fdeb4468be79943de0b21fe5a",
+          "sourceTreeSha256": "c1781ff31fe9ba77473631660de8eb65847c723eabd0fdbf2b420785813bcdb5",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including text within that layout, omitted; adjacent text outside it retained. Case22 contains a labelled examination-area/grade table even without a drawn grid."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-erbstdv-1998-20260630215606-7696d496c8c9",
+      "sourceSlug": "erbstdv_1998",
+      "sourceSha256": "7696d496c8c94a771af67cbe835806545a4849217b056ed758d37465bd0ca200",
+      "sourceTreeSha256": "ee0cfc921aec35e50db9951e1e39e4348ca0fee860388f718b2ba435b7aa4432",
+      "decisions": [
+        {
+          "case": 10,
+          "sourceSlug": "erbstdv_1998",
+          "sourceSha256": "7696d496c8c94a771af67cbe835806545a4849217b056ed758d37465bd0ca200",
+          "sourceXPath": "/dokumente/norm[20]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "a7f5781024a3a0f952c2bb091e23645254ea0c505ec36acddda2b24a8765b27e",
+          "characters": 4677,
+          "id": "de-gii-erbstdv-1998-20260630215606-7696d496c8c9",
+          "sourcePosition": "/dokumente/children/38/children/1/children/0/children/0/children/1/children/1",
+          "subtreeSha256": "3b57306647b839189f65ca364a0346b766cdcf4f3c33a2fb5429ce7561903c50",
+          "sourceTreeSha256": "ee0cfc921aec35e50db9951e1e39e4348ca0fee860388f718b2ba435b7aa4432",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including text within that layout, omitted; adjacent text outside it retained. Case22 contains a labelled examination-area/grade table even without a drawn grid."
+        },
+        {
+          "case": 11,
+          "sourceSlug": "erbstdv_1998",
+          "sourceSha256": "7696d496c8c94a771af67cbe835806545a4849217b056ed758d37465bd0ca200",
+          "sourceXPath": "/dokumente/norm[21]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "49d8ac5567e734bce898da03dcc70eb5f2f4066c5621664cbd06dd79d4768a8b",
+          "characters": 3314,
+          "id": "de-gii-erbstdv-1998-20260630215606-7696d496c8c9",
+          "sourcePosition": "/dokumente/children/40/children/1/children/0/children/0/children/1/children/1",
+          "subtreeSha256": "82973fbb6226ec165e57aaf4563b6445c2f06e9ca51d8a90514cd6ece2b29c22",
+          "sourceTreeSha256": "ee0cfc921aec35e50db9951e1e39e4348ca0fee860388f718b2ba435b7aa4432",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including text within that layout, omitted; adjacent text outside it retained. Case22 contains a labelled examination-area/grade table even without a drawn grid."
+        },
+        {
+          "case": 12,
+          "sourceSlug": "erbstdv_1998",
+          "sourceSha256": "7696d496c8c94a771af67cbe835806545a4849217b056ed758d37465bd0ca200",
+          "sourceXPath": "/dokumente/norm[22]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "289e3b9e83a8529b2bb279c38086e5ff96dc38872c01b353f64ea0a6f862fbc6",
+          "characters": 6922,
+          "id": "de-gii-erbstdv-1998-20260630215606-7696d496c8c9",
+          "sourcePosition": "/dokumente/children/42/children/1/children/0/children/0/children/1/children/1",
+          "subtreeSha256": "9a42f1c5b51171e071ddccc9ec4348615ea7044c47b329d91b6c9958ae9af6e8",
+          "sourceTreeSha256": "ee0cfc921aec35e50db9951e1e39e4348ca0fee860388f718b2ba435b7aa4432",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including text within that layout, omitted; adjacent text outside it retained. Case22 contains a labelled examination-area/grade table even without a drawn grid."
+        },
+        {
+          "case": 13,
+          "sourceSlug": "erbstdv_1998",
+          "sourceSha256": "7696d496c8c94a771af67cbe835806545a4849217b056ed758d37465bd0ca200",
+          "sourceXPath": "/dokumente/norm[23]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "edee6d8750d0ea9fbaf5eb12dd4dfeb7ffbc978d8d66245aeab616937c44f5c2",
+          "characters": 1037,
+          "id": "de-gii-erbstdv-1998-20260630215606-7696d496c8c9",
+          "sourcePosition": "/dokumente/children/44/children/1/children/0/children/0/children/1/children/1",
+          "subtreeSha256": "4e548ac9448e315005c22aacefa91ad6962f5b2302064da3ef15dcf31b4d97fc",
+          "sourceTreeSha256": "ee0cfc921aec35e50db9951e1e39e4348ca0fee860388f718b2ba435b7aa4432",
+          "decision": "retain",
+          "reason": "Plain textual certificate/signature fields, numbered reporting fields with literal units, or sequential section/paragraph headings. Dotted fill-in fields, side-by-side date/signature labels and literal unit exponents alone are not a table or a displayed equation."
+        },
+        {
+          "case": 14,
+          "sourceSlug": "erbstdv_1998",
+          "sourceSha256": "7696d496c8c94a771af67cbe835806545a4849217b056ed758d37465bd0ca200",
+          "sourceXPath": "/dokumente/norm[25]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "d3a616b97cf3d6b67416fbc607454b6b8983a68de872e89ed4117fb4fdae94c9",
+          "characters": 2347,
+          "id": "de-gii-erbstdv-1998-20260630215606-7696d496c8c9",
+          "sourcePosition": "/dokumente/children/48/children/1/children/0/children/0/children/1/children/1",
+          "subtreeSha256": "721e092adb0154e60c7236f29d476fa99f5e3f895b1f79ef364c17d8f339236e",
+          "sourceTreeSha256": "ee0cfc921aec35e50db9951e1e39e4348ca0fee860388f718b2ba435b7aa4432",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including text within that layout, omitted; adjacent text outside it retained. Case22 contains a labelled examination-area/grade table even without a drawn grid."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-ergthaprv-20260506175534-3d997730668c",
+      "sourceSlug": "ergthaprv",
+      "sourceSha256": "3d997730668cdcf7733e55a1e7a6f4fa1adb904b7f5ef1bf7c61bde3bf7ea29e",
+      "sourceTreeSha256": "bd2d483979ac117fcc0baf7538a2b9573d6da31b4092e2da3fc54bb8ae9382d0",
+      "decisions": [
+        {
+          "case": 15,
+          "sourceSlug": "ergthaprv",
+          "sourceSha256": "3d997730668cdcf7733e55a1e7a6f4fa1adb904b7f5ef1bf7c61bde3bf7ea29e",
+          "sourceXPath": "/dokumente/norm[26]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "8954791169629806ecad687d3da7b5a34d8b2eaaf119880a4016e068f6fd3aef",
+          "characters": 848,
+          "id": "de-gii-ergthaprv-20260506175534-3d997730668c",
+          "sourcePosition": "/dokumente/children/50/children/1/children/0/children/0/children/1/children/1",
+          "subtreeSha256": "51b08d899a627f1746fa8781ccd254424a9ff06394a508ee6b14053d9bc6d5e3",
+          "sourceTreeSha256": "bd2d483979ac117fcc0baf7538a2b9573d6da31b4092e2da3fc54bb8ae9382d0",
+          "decision": "retain",
+          "reason": "Plain textual certificate/signature fields, numbered reporting fields with literal units, or sequential section/paragraph headings. Dotted fill-in fields, side-by-side date/signature labels and literal unit exponents alone are not a table or a displayed equation."
+        },
+        {
+          "case": 16,
+          "sourceSlug": "ergthaprv",
+          "sourceSha256": "3d997730668cdcf7733e55a1e7a6f4fa1adb904b7f5ef1bf7c61bde3bf7ea29e",
+          "sourceXPath": "/dokumente/norm[27]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "3f394bef25beba7ab54c34b0b5b5123b7a6e0d381f8e89bc2a77c4e3ea7989d2",
+          "characters": 999,
+          "id": "de-gii-ergthaprv-20260506175534-3d997730668c",
+          "sourcePosition": "/dokumente/children/52/children/1/children/0/children/0/children/1/children/1",
+          "subtreeSha256": "238e1c17bbc5473f7b42e687987a990706d02b8efd75a009ca08a9be96dcd75c",
+          "sourceTreeSha256": "bd2d483979ac117fcc0baf7538a2b9573d6da31b4092e2da3fc54bb8ae9382d0",
+          "decision": "retain",
+          "reason": "Plain textual certificate/signature fields, numbered reporting fields with literal units, or sequential section/paragraph headings. Dotted fill-in fields, side-by-side date/signature labels and literal unit exponents alone are not a table or a displayed equation."
+        },
+        {
+          "case": 17,
+          "sourceSlug": "ergthaprv",
+          "sourceSha256": "3d997730668cdcf7733e55a1e7a6f4fa1adb904b7f5ef1bf7c61bde3bf7ea29e",
+          "sourceXPath": "/dokumente/norm[28]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "87eea966f7e37eb42ef6676880906c11c23d40c13629431f61ab7fd312182384",
+          "characters": 606,
+          "id": "de-gii-ergthaprv-20260506175534-3d997730668c",
+          "sourcePosition": "/dokumente/children/54/children/1/children/0/children/0/children/1/children/1",
+          "subtreeSha256": "ee0f5585ef1da1325105ae5ad7a8a5c4786a051f3c389f317d68c9a5c8e06981",
+          "sourceTreeSha256": "bd2d483979ac117fcc0baf7538a2b9573d6da31b4092e2da3fc54bb8ae9382d0",
+          "decision": "retain",
+          "reason": "Plain textual certificate/signature fields, numbered reporting fields with literal units, or sequential section/paragraph headings. Dotted fill-in fields, side-by-side date/signature labels and literal unit exponents alone are not a table or a displayed equation."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-erstanzv-20130405132911-5a7079f4d7fe",
+      "sourceSlug": "erstanzv",
+      "sourceSha256": "5a7079f4d7fe6fccd6dd29bca4a499904e5ea8ddd242d3b53c1c1d3adddac148",
+      "sourceTreeSha256": "86813ae20cbeea20c5553c5429237057427913cffe91b0091e9a7b8925810133",
+      "decisions": [
+        {
+          "case": 18,
+          "sourceSlug": "erstanzv",
+          "sourceSha256": "5a7079f4d7fe6fccd6dd29bca4a499904e5ea8ddd242d3b53c1c1d3adddac148",
+          "sourceXPath": "/dokumente/norm[5]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "e37410905225b70317f4c7bb47bb7d6aa35567310a31d7ba83d75ceba3ed5370",
+          "characters": 5284,
+          "id": "de-gii-erstanzv-20130405132911-5a7079f4d7fe",
+          "sourcePosition": "/dokumente/children/8/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "b2c9532f07739555290cdf0fa6db31748cb2c18f9cbeb96cd55da1553e943f40",
+          "sourceTreeSha256": "86813ae20cbeea20c5553c5429237057427913cffe91b0091e9a7b8925810133",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including text within that layout, omitted; adjacent text outside it retained. Case22 contains a labelled examination-area/grade table even without a drawn grid."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-erws-ag-20260506175102-5144bacee865",
+      "sourceSlug": "erws_ag",
+      "sourceSha256": "5144bacee8653ddd36ccad4e81c53a17dba73409896f333eab1eda3ba08e9640",
+      "sourceTreeSha256": "a2b58bf8bfb96abd06cd4857d090998e7e39ee9722adf1103a40d31d0878089b",
+      "decisions": [
+        {
+          "case": 19,
+          "sourceSlug": "erws_ag",
+          "sourceSha256": "5144bacee8653ddd36ccad4e81c53a17dba73409896f333eab1eda3ba08e9640",
+          "sourceXPath": "/dokumente/norm[2]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "e1bfe31f1ae6d6561080c7e2c74c7ff9432e48008f8b2fff6b0df95418f93a91",
+          "characters": 1042,
+          "id": "de-gii-erws-ag-20260506175102-5144bacee865",
+          "sourcePosition": "/dokumente/children/2/children/1/children/0/children/0/children/0/children/1",
+          "subtreeSha256": "61f0c092bf0e399e184bc1cbe68221a9802a95371bac41357a513ac8e0d68821",
+          "sourceTreeSha256": "a2b58bf8bfb96abd06cd4857d090998e7e39ee9722adf1103a40d31d0878089b",
+          "decision": "retain",
+          "reason": "Plain textual certificate/signature fields, numbered reporting fields with literal units, or sequential section/paragraph headings. Dotted fill-in fields, side-by-side date/signature labels and literal unit exponents alone are not a table or a displayed equation."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-esbo-20261028220003-c08dc3d3fc4f",
+      "sourceSlug": "esbo",
+      "sourceSha256": "c08dc3d3fc4f901fec50c8fc8dbdf97a1f4b714178c3779083dc6a8978c6bbb7",
+      "sourceTreeSha256": "c8fcb9841045c06b2dc4717149932f1b7ff7b1aa26a8ed84b75104d3232659a9",
+      "decisions": [
+        {
+          "case": 20,
+          "sourceSlug": "esbo",
+          "sourceSha256": "c08dc3d3fc4f901fec50c8fc8dbdf97a1f4b714178c3779083dc6a8978c6bbb7",
+          "sourceXPath": "/dokumente/norm[43]/textdaten[1]/text[1]/Content[1]/P[7]/pre[1]",
+          "preTextSha256": "bdf95e5b1dac6b4c4e5051fe11fe6a87bbff5a0ce526e6ed5d20e4404b228a18",
+          "characters": 113,
+          "id": "de-gii-esbo-20261028220003-c08dc3d3fc4f",
+          "sourcePosition": "/dokumente/children/84/children/1/children/0/children/0/children/6/children/3",
+          "subtreeSha256": "054251516466c9aa6795298a5db1e27df4f30337f38015c5fbd96cbdcfe2c66e",
+          "sourceTreeSha256": "c8fcb9841045c06b2dc4717149932f1b7ff7b1aa26a8ed84b75104d3232659a9",
+          "decision": "omit-formula",
+          "reason": "Displayed speed/superelevation square-root equation with vertically aligned fractions; omit this exact formula block without reconstructing it."
+        },
+        {
+          "case": 21,
+          "sourceSlug": "esbo",
+          "sourceSha256": "c08dc3d3fc4f901fec50c8fc8dbdf97a1f4b714178c3779083dc6a8978c6bbb7",
+          "sourceXPath": "/dokumente/norm[43]/textdaten[1]/text[1]/Content[1]/P[7]/pre[2]",
+          "preTextSha256": "3a0331cda8981e417e709f09de5d130b22c94051ec84bb589e8117193034d07a",
+          "characters": 115,
+          "id": "de-gii-esbo-20261028220003-c08dc3d3fc4f",
+          "sourcePosition": "/dokumente/children/84/children/1/children/0/children/0/children/6/children/6",
+          "subtreeSha256": "741582db8765ad4577360bd60d71b8229caa20a37699bd06c6e740216a4bc766",
+          "sourceTreeSha256": "c8fcb9841045c06b2dc4717149932f1b7ff7b1aa26a8ed84b75104d3232659a9",
+          "decision": "omit-formula",
+          "reason": "Displayed speed/superelevation square-root equation with vertically aligned fractions; omit this exact formula block without reconstructing it."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-fachhwirtprv-20260506175552-997f65d78505",
+      "sourceSlug": "fachhwirtprv",
+      "sourceSha256": "997f65d78505c8f98459c983fb2472030ba0c0e54005d146671789bf49400ece",
+      "sourceTreeSha256": "9662a1b1803a69f4a0d52e886ff9e40e62705bc6ad687a5a56e83195002ffa1e",
+      "decisions": [
+        {
+          "case": 22,
+          "sourceSlug": "fachhwirtprv",
+          "sourceSha256": "997f65d78505c8f98459c983fb2472030ba0c0e54005d146671789bf49400ece",
+          "sourceXPath": "/dokumente/norm[16]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "b31226e2117d85750cd2c1696d830da0c5152f189bcdb2307c6df71abecd0f3a",
+          "characters": 1747,
+          "id": "de-gii-fachhwirtprv-20260506175552-997f65d78505",
+          "sourcePosition": "/dokumente/children/30/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "f60be62b0c9f2cedb8e0d54394fa67d15f6ddd962ac98c1a1c3f25e6eaa923c4",
+          "sourceTreeSha256": "9662a1b1803a69f4a0d52e886ff9e40e62705bc6ad687a5a56e83195002ffa1e",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including text within that layout, omitted; adjacent text outside it retained. Case22 contains a labelled examination-area/grade table even without a drawn grid."
+        }
+      ]
+    }
+  ],
+  "policy": "Explicit source-SHA/tree/XPath/subtree/text bound verdict for every eligible pre.13 visual/formula subtrees omitted;9 textual forms/units/lists retained. No old source/rendering is modified."
+}

@@ -1,10 +1,11 @@
 {
-  "asOf": "2026-12-13T14:43:50.368507+00:00",
-  "sourceBatch": "rendering-v2-20261213",
+  "asOf": "2026-12-13T15:24:17.428598+00:00",
+  "sourceBatch": "20261213-batch5",
   "officialInventoryEntries": 6155,
-  "selectedDocuments": 1612,
-  "sourceReviewSha256": "7d8e205eb1aa80a3d5dfc2d301f10435713a1608cab18b203e83af58074de715",
+  "selectedDocuments": 2112,
+  "sourceReviewSha256": "423cce9f8a0a4933bd47158fa50ee7f2134674c7d91ed5b9f6440c9baaa55b55",
   "firstBaseCommit": "0b0d89d724c7c536467b68baedcadc2900652658",
-  "previousPublishedCommit": "b9974edccd706e093effda0f9c98e960c4ee6b4e",
-  "newLegalAmendments": 0
+  "previousPublishedCommit": "671632d52bd2081035c756c02b615378a27acdb8",
+  "newLegalAmendments": 0,
+  "newOfficialSourceSnapshots": 500
 }

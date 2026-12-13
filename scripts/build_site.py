@@ -26,6 +26,9 @@ assert latest_fourth['totalDocuments']==500 and latest_fourth['documents']==docu
 assert sha((ROOT/'catalog-shards/de-20261213-batch4.json').read_bytes())=='c299d9ffd7f1d892e33cd34098ead0519c39f07afa8ba92794b3cc5dfa5d3c41'
 assert sha((ROOT/'content/semantic-layout-review.json').read_bytes())=='e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8'
 corrections=load(ROOT/'catalog-shards/de-rendering-v2-20261213.json');assert corrections['totalDocuments']==12 and corrections['documents']==documents[1600:1612] and corrections['newLegalAmendments']==0
+assert sha((ROOT/'catalog-shards/de-rendering-v2-20261213.json').read_bytes())=='45ca312dc955eac7cfe582713c881e47ad2fa013b5cf290eea1bcfedf3d13fe0'
+assert sha((ROOT/'content/semantic-layout-review-batch5.json').read_bytes())=='d45f254c2d0a3d191ddebb89b0eef3483f216972a532834ef8332f1df4f9f593'
+fifth=load(ROOT/'catalog-shards/de-20261213-batch5.json');assert fifth['totalDocuments']==500 and fifth['documents']==documents[1612:2112]
 prefix=(ROOT/'templates/page-prefix.tpl').read_text(encoding='utf-8');suffix=(ROOT/'templates/page-suffix.tpl').read_text(encoding='utf-8')
 languages={'ko':('', '독일 법령'),'en':('en/','German legislation'),'zh':('zh/','德国法规'),'es':('es/','Legislación alemana'),'de':('de/','Deutsche Gesetze')}
 def page(title,canonical,lang,body):
@@ -36,6 +39,7 @@ for d in documents:
     assert d['documentLanguage']=='de' and d['repository']=='world-law-de' and d['canonicalUrl']==BASE+d['localPath']
     body=load(ROOT/'content/bodies'/(d['id']+'.json'))['html'].encode('utf-8');assert sha(body)==d['structuredRendering']['htmlSha256']
     details={'Source':d['sourcePage'],'Edition':d['revisionIdentifier'],'XML build date':d['sourceBuildDate'],'Retrieved':d['retrievedAt'],'Ausfertigung (execution, not commencement)':d['originalExecutionDate'],'Commencement':'Not independently resolved','Edition status':'Official-portal non-authentic consolidation; current/historical legal force not independently certified','Source XML SHA-256':d['sourceSha256'],'Retained text SHA-256':d['textSha256']}
+    if d.get('originalExecutionDateRaw')=='0000-00-00':details['Ausfertigung (execution, not commencement)']='Not supplied; source placeholder0000-00-00, not a real date'
     if d.get('parentSourceRelationship'):
         relation=d['parentSourceRelationship'];details['Parent source / adoption']=relation['sourcePage'];details['Current official related section']=relation['currentOfficialSectionUrl'];details['Parent relationship limits']=relation['notice']
     if d.get('renderingRevision'):
@@ -56,7 +60,7 @@ for d in documents:
     pending[d['localPath']]=html
 groups={}
 for d in documents:groups.setdefault((d['lawIdentifier'],d['sourceSha256']),[]).append(d)
-assert len(groups)==1600
+assert len(groups)==2100
 preferred=[next((d for d in reversed(group) if d.get('renderingRevision')),group[0]) for group in groups.values()]
 items=''
 for group in groups.values():
