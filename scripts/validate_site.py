@@ -5,6 +5,7 @@ from html.parser import HTMLParser
 from collections import Counter
 import hashlib,json,re,sys,xml.etree.ElementTree as ET
 from source_projection import render,verify_projection,xml_tree
+from source_projection_v2 import render as render_v2,verify_projection as verify_v2
 ROOT=Path(__file__).resolve().parents[1];BASE='https://nanalab.kr/world-law-de/'
 def load(p):return json.loads(p.read_text(encoding='utf-8-sig'))
 def sha(b):return hashlib.sha256(b).hexdigest()
@@ -18,6 +19,9 @@ assert sha((ROOT/'catalog-shards/de-20261213-batch2.json').read_bytes())=='16450
 latest=load(ROOT/'catalog-shards/de-20261213-batch3.json');assert latest['totalDocuments']==500 and latest['documents']==documents[600:1100]
 assert sha((ROOT/'catalog-shards/de-20261213-batch3.json').read_bytes())=='8040f088e7baeea84d4c88d577b8eedb188ad337873afbabf724bb1d71b815b1','Previously published third catalog bytes must remain immutable'
 fourth=load(ROOT/'catalog-shards/de-20261213-batch4.json');assert fourth['totalDocuments']==500 and fourth['documents']==documents[1100:1600]
+assert sha((ROOT/'catalog-shards/de-20261213-batch4.json').read_bytes())=='c299d9ffd7f1d892e33cd34098ead0519c39f07afa8ba92794b3cc5dfa5d3c41'
+assert sha((ROOT/'content/semantic-layout-review.json').read_bytes())=='e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8'
+corrections=load(ROOT/'catalog-shards/de-rendering-v2-20261213.json');assert corrections['totalDocuments']==12 and corrections['documents']==documents[1600:1612] and corrections['newLegalAmendments']==0
 pages=list(ROOT.rglob('*.html'));assert len(pages)==len(documents)+5
 ids=set();versions=set();texts=set();canonical=set();links=0
 landing_html=[(ROOT/(prefix+'index.html')).read_text(encoding='utf-8') for prefix in ['','en/','zh/','es/','de/']]
@@ -43,7 +47,12 @@ for page in pages:
         if u.netloc=='nanalab.kr' and u.path.startswith('/world-law-de/'):
             path=unquote(u.path[len('/world-law-de/'):]);path+='index.html' if not path or path.endswith('/') else ''
             assert (ROOT/path).is_file(),(relative,path);links+=1
+byid={d['id']:d for d in documents}
 for d in documents:
+    if d.get('renderingRevision'):
+        previous=byid[d['renderingRevision']['previousDocumentId']]
+        for field in ['lawIdentifier','sourceSlug','sourceSha256','archiveSha256','sourcePage','sourceData','retrievedAt','originalExecutionDate','sourceBuildDate','rights','rightsUrl']:assert d[field]==previous[field]
+        assert d['editionIntent']=='rendering-correction' and not d['renderingRevision']['newLegalAmendment'] and d['originalSourceRevisionIdentifier']==previous['revisionIdentifier'] and d['renderingRevision']['reviewSha256']=='e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8'
     assert d['id'] not in ids;ids.add(d['id'])
     version=(d['lawIdentifier'],d['revisionIdentifier']);assert version not in versions;versions.add(version)
     assert d['textSha256'] not in texts;texts.add(d['textSha256'])
@@ -70,16 +79,16 @@ assert 'User-agent: *\nAllow: /' in (ROOT/'robots.txt').read_text(encoding='utf-
 private=0;leaves=0;omissions=0
 if len(sys.argv) in [2,3]:
     task=Path(sys.argv[1]).resolve();receipts=load(task/'source-receipts.json');review=load(task/'source-review.json')
-    assert review['passed'] and len(review['documents'])==500 and len(documents)==1600
+    assert review['passed'] and review['processingCorrectionNotLegalAmendment'] and len(review['documents'])==12 and len(documents)==1612
     originals={r['slug']:r for r in receipts['documents']}
     reviewed={d['id']:{k:v for k,v in d.items() if k!='fragmentFile'} for d in review['documents']}
-    selected=[d for d in documents if d['sourceSlug'] in originals]
-    assert len(selected)==len(originals)==len(reviewed)==500 and all(d==reviewed[d['id']] for d in selected),'Every new public record must exactly match the reviewed source plan'
+    selected=[d for d in documents if d['id'] in reviewed]
+    assert len(selected)==len(originals)==len(reviewed)==12 and all(d==reviewed[d['id']] for d in selected),'Every new public record must exactly match the reviewed source plan'
     for d in selected:
         r=originals[d['sourceSlug']];raw=(task/'sources'/d['sourceSlug']/r['xml']['file']).read_bytes();assert sha(raw)==d['sourceSha256']==r['xml']['sha256']
         assert d['retrievedAt']==r['retrievedAt'] and sha((task/'sources'/d['sourceSlug']/r['zip']['file']).read_bytes())==d['archiveSha256']
         source=ET.fromstring(raw);tree=xml_tree(source);body=load(ROOT/'content/bodies'/(d['id']+'.json'))['html']
-        generated,text,structure,excluded=render(tree,d['sourcePage']);proof=verify_projection(tree,body)
+        generated,text,structure,excluded=render_v2(tree,d['sourcePage'],d['semanticLayoutReview']);proof=verify_v2(tree,body,d['semanticLayoutReview'])
         assert generated==body and structure==d['structuredRendering'] and excluded==d['omissions'] and proof==d['projection']
         assert d['title']==''.join(source.find('norm/metadaten/langue').itertext()) and d['sourceBuildDate']==source.attrib['builddate']
         assert d['originalExecutionDate']==source.findtext('norm/metadaten/ausfertigung-datum')
@@ -87,11 +96,11 @@ if len(sys.argv) in [2,3]:
     # A text mutation and source-attribute mutation must each fail independent projection.
     d=selected[0];raw=(task/'sources'/d['sourceSlug']/'source.xml').read_bytes();tree=xml_tree(ET.fromstring(raw));fragment=load(ROOT/'content/bodies'/(d['id']+'.json'))['html']
     mutated,n=re.subn(r'(<span data-dl="\d+">)',r'\1CORRUPTED',fragment,count=1);assert n==1
-    try:verify_projection(tree,mutated)
+    try:verify_v2(tree,mutated,d['semanticLayoutReview'])
     except AssertionError:pass
     else:raise AssertionError('Corrupt statutory text accepted')
     mutated=fragment.replace('data-da="','data-da="CORRUPTED',1)
-    try:verify_projection(tree,mutated)
+    try:verify_v2(tree,mutated,d['semanticLayoutReview'])
     except (AssertionError,json.JSONDecodeError):pass
     else:raise AssertionError('Corrupt source attributes accepted')
 result={'passed':True,'documents':len(documents),'htmlPages':len(pages),'sitemapUrls':len(locations),'internalLinksChecked':links,'privateSourcesRechecked':private,'retainedLeaves':leaves,'omittedSubtrees':omissions,'allFourPublisherTagsAndNoscript':True,'localGuardBeforeNetworkScripts':True,'corruptTextAndAttributesRejected':bool(private),'nationalCompletenessCertified':False,'legalForceCertified':False}

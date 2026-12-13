@@ -4,15 +4,18 @@
   "publicBase": "https://nanalab.kr/world-law-de/",
   "counts": {
     "localSourceDocuments": 1600,
+    "localRenderingSnapshots": 1612,
+    "correctedRenderingSnapshots": 12,
+    "distinctOfficialLawIdentifiers": 1600,
     "localNormativeBodyDocuments": 1587,
     "sourceExcerptDocuments": 13,
     "factualHeadingDocuments": 3,
-    "localLawDocuments": 1600,
-    "localHtmlPages": 1605,
-    "localCanonicalPages": 1605,
-    "sitemapUrls": 1605
+    "localLawDocuments": 1612,
+    "localHtmlPages": 1617,
+    "localCanonicalPages": 1617,
+    "sitemapUrls": 1617
   },
-  "asOf": "2026-12-13T13:59:57.741951+00:00",
+  "asOf": "2026-12-13T14:43:50.368507+00:00",
   "languages": [
     "ko",
     "en",

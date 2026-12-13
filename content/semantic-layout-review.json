@@ -1,0 +1,1092 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed",
+  "reviewedAt": "2026-12-13T14:39:13.234936+00:00",
+  "renderer": "de-xml-text-structure-v2",
+  "sourceQueueSha256": "c60b05ef66f63255e446ca2a6b415f5bc6831a5fc67ebb869434226a68bf1ffa",
+  "casesReviewed": 65,
+  "decisionCounts": {
+    "omit-table": 27,
+    "omit-formula": 14,
+    "retain": 23,
+    "omit-figure": 1
+  },
+  "sourceRecordsReviewed": 20,
+  "correctedRenderingSources": 12,
+  "newLegalAmendments": 0,
+  "officialEditionOrRetrievalChanged": false,
+  "sourceDocuments": [
+    {
+      "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+      "sourceSlug": "luftpersvdv_2",
+      "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+      "sourceTreeSha256": "6e49e1814195a4038597d2184860fe511b6156ced20b54513779f19c37d0cd45",
+      "decisions": [
+        {
+          "case": 1,
+          "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+          "sourceSlug": "luftpersvdv_2",
+          "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+          "sourceXPath": "/dokumente/norm[32]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "94479479e66187557f49b5e5bdf8877e43ea042f400d889fe8c0a445fa937016",
+          "characters": 8447,
+          "sourcePosition": "/dokumente/children/62/children/1/children/0/children/0/children/1/children/2",
+          "subtreeSha256": "d0640948d7ed141ea89ccb7636babf50284095202fd92b96d34d42d8ab3a5c9a",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "6e49e1814195a4038597d2184860fe511b6156ced20b54513779f19c37d0cd45"
+        },
+        {
+          "case": 2,
+          "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+          "sourceSlug": "luftpersvdv_2",
+          "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+          "sourceXPath": "/dokumente/norm[34]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "f532fb3f783f78c1fff30b4b49e3ed093d4500e38cb51f0dee9374ebd0b36e45",
+          "characters": 8319,
+          "sourcePosition": "/dokumente/children/66/children/1/children/0/children/0/children/1/children/2",
+          "subtreeSha256": "6044e0e41bae87ec34a20fa1724c0770dccbb9695f9b97c4220af5710e783bc3",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "6e49e1814195a4038597d2184860fe511b6156ced20b54513779f19c37d0cd45"
+        },
+        {
+          "case": 3,
+          "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+          "sourceSlug": "luftpersvdv_2",
+          "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+          "sourceXPath": "/dokumente/norm[36]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "cb81e57b2f091c4ac4739588710852de8f9d81293e6abf1abce6d35dc32cae9d",
+          "characters": 7224,
+          "sourcePosition": "/dokumente/children/70/children/1/children/0/children/0/children/1/children/2",
+          "subtreeSha256": "f9376c07a2cf82d56a5083c62d72ec66877aca1ded6425d0e37c27ad3e365bfc",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "6e49e1814195a4038597d2184860fe511b6156ced20b54513779f19c37d0cd45"
+        },
+        {
+          "case": 4,
+          "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+          "sourceSlug": "luftpersvdv_2",
+          "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+          "sourceXPath": "/dokumente/norm[42]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "7d656ff82792bda24a41b427a68fa65391c321748acdcb907000a8e0a9fa0165",
+          "characters": 3047,
+          "sourcePosition": "/dokumente/children/82/children/1/children/0/children/0/children/1/children/2",
+          "subtreeSha256": "b157f568b43a9b406fd0763eaab7cc5c8c7197c8fc03bbe4d32cd8f094d2c7f7",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "6e49e1814195a4038597d2184860fe511b6156ced20b54513779f19c37d0cd45"
+        },
+        {
+          "case": 5,
+          "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+          "sourceSlug": "luftpersvdv_2",
+          "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+          "sourceXPath": "/dokumente/norm[49]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "f75e152c024f9e2f15e121ec76962047d9331ae50407f84e1d9c0e058f27c989",
+          "characters": 3658,
+          "sourcePosition": "/dokumente/children/96/children/1/children/0/children/0/children/1/children/2",
+          "subtreeSha256": "8092cb120f967c1771c382637a60095937faa5876bd88200b7ee7eb2cf4adc3d",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "6e49e1814195a4038597d2184860fe511b6156ced20b54513779f19c37d0cd45"
+        },
+        {
+          "case": 6,
+          "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+          "sourceSlug": "luftpersvdv_2",
+          "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+          "sourceXPath": "/dokumente/norm[53]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "cdf305a23920eb6dcb441a25371a586cfccd8e20888d027aad9ff0abcacdf645",
+          "characters": 6933,
+          "sourcePosition": "/dokumente/children/104/children/1/children/0/children/0/children/1/children/2",
+          "subtreeSha256": "beca30701246001c2b226cd4f4a759775db851661ac9b5690d27ce76499689ab",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "6e49e1814195a4038597d2184860fe511b6156ced20b54513779f19c37d0cd45"
+        },
+        {
+          "case": 7,
+          "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+          "sourceSlug": "luftpersvdv_2",
+          "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+          "sourceXPath": "/dokumente/norm[57]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "994eb22bbffafa1071b5dc7816b6948b376b1774606cfa5c3bd11e35ae463510",
+          "characters": 16992,
+          "sourcePosition": "/dokumente/children/112/children/1/children/0/children/0/children/1/children/2",
+          "subtreeSha256": "b608b206a760d1d720ac4217850515ee6e7a431ea254bc7b3019ae8e623aaad9",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "6e49e1814195a4038597d2184860fe511b6156ced20b54513779f19c37d0cd45"
+        },
+        {
+          "case": 8,
+          "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+          "sourceSlug": "luftpersvdv_2",
+          "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+          "sourceXPath": "/dokumente/norm[59]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "24b283e609764be2dd60a29d75672743f580464ce7e6b73296c23282839a8ce4",
+          "characters": 5181,
+          "sourcePosition": "/dokumente/children/116/children/1/children/0/children/0/children/1/children/2",
+          "subtreeSha256": "17c38d42866b7bc211a6f856f1e0367971eb718c7eca84aaacfff9ed1578b6a7",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "6e49e1814195a4038597d2184860fe511b6156ced20b54513779f19c37d0cd45"
+        },
+        {
+          "case": 9,
+          "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+          "sourceSlug": "luftpersvdv_2",
+          "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+          "sourceXPath": "/dokumente/norm[60]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "9c04cc96059bb9ceb04d4533464a8f7ceb1984bc975bdde660c13da3dd280751",
+          "characters": 4103,
+          "sourcePosition": "/dokumente/children/118/children/1/children/0/children/0/children/1/children/25",
+          "subtreeSha256": "7d0a24cf2ba31b55980eba22c113d4724a3c289e4e06739da12920215e938ba6",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "6e49e1814195a4038597d2184860fe511b6156ced20b54513779f19c37d0cd45"
+        },
+        {
+          "case": 10,
+          "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+          "sourceSlug": "luftpersvdv_2",
+          "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+          "sourceXPath": "/dokumente/norm[66]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "99a6a711554d220579d5c944f5fda2df8c4e0d6ea3d343abb5106d2e47df8883",
+          "characters": 5321,
+          "sourcePosition": "/dokumente/children/130/children/1/children/0/children/0/children/1/children/1",
+          "subtreeSha256": "7962300d7192280073a9c413b11d95529767f237aa7345bbf9d96017712d0229",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "6e49e1814195a4038597d2184860fe511b6156ced20b54513779f19c37d0cd45"
+        },
+        {
+          "case": 11,
+          "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+          "sourceSlug": "luftpersvdv_2",
+          "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+          "sourceXPath": "/dokumente/norm[68]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "2ff623ac452781bc99a47aa672d1b9d88e64c51417199d512e35f62a9a782d3c",
+          "characters": 9215,
+          "sourcePosition": "/dokumente/children/134/children/1/children/0/children/0/children/1/children/2",
+          "subtreeSha256": "14343503c7c2f2c33056201c653dfc5acda1fbffc8c42a1b2bfbe663ab5fac4d",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "6e49e1814195a4038597d2184860fe511b6156ced20b54513779f19c37d0cd45"
+        },
+        {
+          "case": 12,
+          "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+          "sourceSlug": "luftpersvdv_2",
+          "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+          "sourceXPath": "/dokumente/norm[72]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "e6d33cb7f2d1002df46862af60e420c4245d9508a27bdd2f9caa8d9c409504af",
+          "characters": 2139,
+          "sourcePosition": "/dokumente/children/142/children/1/children/0/children/0/children/1/children/6",
+          "subtreeSha256": "cdd47f29436f5ca816302ed132be23d23a504e5b7e603c9b85781c5b06b44f8d",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "6e49e1814195a4038597d2184860fe511b6156ced20b54513779f19c37d0cd45"
+        },
+        {
+          "case": 13,
+          "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+          "sourceSlug": "luftpersvdv_2",
+          "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+          "sourceXPath": "/dokumente/norm[74]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "ce8b58acb395f63c04c324d3a8988d017c84ceb4927bfdd189812ac011c61b8f",
+          "characters": 2728,
+          "sourcePosition": "/dokumente/children/146/children/1/children/0/children/0/children/1/children/2",
+          "subtreeSha256": "0c32e7bc5a80a5be19f88bb344f251ead2758d9d4d6aecd83c897022c6a48cd5",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "6e49e1814195a4038597d2184860fe511b6156ced20b54513779f19c37d0cd45"
+        },
+        {
+          "case": 14,
+          "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+          "sourceSlug": "luftpersvdv_2",
+          "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+          "sourceXPath": "/dokumente/norm[78]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "d96ba2741a54852dcb1aaf30ae7006a02297cf49364473338d5fafd0dcab9909",
+          "characters": 2161,
+          "sourcePosition": "/dokumente/children/154/children/1/children/0/children/0/children/1/children/2",
+          "subtreeSha256": "3a96b36c7102d0eec39337cf5bb530675b83fca40fceb00134f3d9af45e7020b",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "6e49e1814195a4038597d2184860fe511b6156ced20b54513779f19c37d0cd45"
+        },
+        {
+          "case": 15,
+          "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+          "sourceSlug": "luftpersvdv_2",
+          "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+          "sourceXPath": "/dokumente/norm[80]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "3849c4fb983956e0299f1755990117d5fd5aafc162265eefcb0bc1fc4d4e8072",
+          "characters": 3870,
+          "sourcePosition": "/dokumente/children/158/children/1/children/0/children/0/children/1/children/2",
+          "subtreeSha256": "f288a0fc0fe78dcaec3d4ce9bb4428edd421667327c315a8ae1098a466f9a508",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "6e49e1814195a4038597d2184860fe511b6156ced20b54513779f19c37d0cd45"
+        },
+        {
+          "case": 16,
+          "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+          "sourceSlug": "luftpersvdv_2",
+          "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+          "sourceXPath": "/dokumente/norm[84]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "e3d2d91471de0a4f2614c18f0b9ee83c809d5f994f33937f452b9c87208af810",
+          "characters": 2797,
+          "sourcePosition": "/dokumente/children/166/children/1/children/0/children/0/children/1/children/2",
+          "subtreeSha256": "93698a6eb6884ae632a7dd865d037ce284f43869088345543308dc25f6c1c757",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "6e49e1814195a4038597d2184860fe511b6156ced20b54513779f19c37d0cd45"
+        },
+        {
+          "case": 17,
+          "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+          "sourceSlug": "luftpersvdv_2",
+          "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+          "sourceXPath": "/dokumente/norm[86]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "ba24780b061333fc2d7c4558d0e8ba8d01cbb56afeb10afef06c5851d653f29d",
+          "characters": 6660,
+          "sourcePosition": "/dokumente/children/170/children/1/children/0/children/0/children/1/children/2",
+          "subtreeSha256": "5ee7aac8e32e69be5be0594bda30d6d0e2d688acd4fb979144afccbfe3565cfe",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "6e49e1814195a4038597d2184860fe511b6156ced20b54513779f19c37d0cd45"
+        },
+        {
+          "case": 18,
+          "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+          "sourceSlug": "luftpersvdv_2",
+          "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+          "sourceXPath": "/dokumente/norm[90]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "bdbfdb1eedf9260536d5bc26ab013c6cab1e668b6f57879c67447579d18aeeb1",
+          "characters": 3094,
+          "sourcePosition": "/dokumente/children/178/children/1/children/0/children/0/children/1/children/2",
+          "subtreeSha256": "85bea5f170ae48fdd2e53a07ac288ab9cd56c29d0a7927617ff19f7193a1b64b",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "6e49e1814195a4038597d2184860fe511b6156ced20b54513779f19c37d0cd45"
+        }
+      ]
+    },
+    {
+      "id": "de-gii-wassv-2-20260506174922-9804376a34c7",
+      "sourceSlug": "wassv_2",
+      "sourceSha256": "9804376a34c7d125ba4fa4f954cff66b1bc9021fb5ed05843113057a0c41d07c",
+      "sourceTreeSha256": "93a5654545466f983e28aed43ef9bf6651171b998c471bde5e7dcd4072c77ee9",
+      "decisions": [
+        {
+          "case": 19,
+          "id": "de-gii-wassv-2-20260506174922-9804376a34c7",
+          "sourceSlug": "wassv_2",
+          "sourceSha256": "9804376a34c7d125ba4fa4f954cff66b1bc9021fb5ed05843113057a0c41d07c",
+          "sourceXPath": "/dokumente/norm[7]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "9e037c04e8e4d373712b2e948c61bb74c3baa37070a347964d2e825d036618ec",
+          "characters": 121,
+          "sourcePosition": "/dokumente/children/12/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "9b54b2d1f4a788eba299907c46671aa44296a0c295271ed21a804d221a7346ec",
+          "decision": "omit-formula",
+          "reason": "Displayed mathematical/calculation layout, including its formula block; literal source positions, variables and original edition remain in the source receipt, not reconstructed as prose.",
+          "sourceTreeSha256": "93a5654545466f983e28aed43ef9bf6651171b998c471bde5e7dcd4072c77ee9"
+        },
+        {
+          "case": 20,
+          "id": "de-gii-wassv-2-20260506174922-9804376a34c7",
+          "sourceSlug": "wassv_2",
+          "sourceSha256": "9804376a34c7d125ba4fa4f954cff66b1bc9021fb5ed05843113057a0c41d07c",
+          "sourceXPath": "/dokumente/norm[7]/textdaten[1]/text[1]/Content[1]/P[1]/pre[2]",
+          "preTextSha256": "baa253eb62aff1fa0adecf43e791a3aa2d92f32a1449f0a433ae7f67272435c8",
+          "characters": 163,
+          "sourcePosition": "/dokumente/children/12/children/1/children/0/children/0/children/0/children/6",
+          "subtreeSha256": "b0070e61fc0f99caa10e121d9d6f3554d3858e256e95d6c23776c348ba7f0234",
+          "decision": "omit-formula",
+          "reason": "Displayed mathematical/calculation layout, including its formula block; literal source positions, variables and original edition remain in the source receipt, not reconstructed as prose.",
+          "sourceTreeSha256": "93a5654545466f983e28aed43ef9bf6651171b998c471bde5e7dcd4072c77ee9"
+        }
+      ]
+    },
+    {
+      "id": "de-gii-bimschv-24-20231128213524-d3be142747c6",
+      "sourceSlug": "bimschv_24",
+      "sourceSha256": "d3be142747c6df34d9e9d73085e0474237c354a99a1bd49257f3092d0ecc1bb7",
+      "sourceTreeSha256": "6740752ee3ca7325e3013e2d359e7cadbaf9552d995dbc452925c5c672fcd889",
+      "decisions": [
+        {
+          "case": 21,
+          "id": "de-gii-bimschv-24-20231128213524-d3be142747c6",
+          "sourceSlug": "bimschv_24",
+          "sourceSha256": "d3be142747c6df34d9e9d73085e0474237c354a99a1bd49257f3092d0ecc1bb7",
+          "sourceXPath": "/dokumente/norm[9]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "dc4c27b101073c0d81d77d05af101efafb12a5dd65ae6e9bc1ef7b0cdfc3c2f7",
+          "characters": 238,
+          "sourcePosition": "/dokumente/children/16/children/1/children/0/children/0/children/1/children/18",
+          "subtreeSha256": "b3fffd4974cef0fb4a761379f5b9dc8bd28ccf5317fcfbcc928b08c10eaf96b2",
+          "decision": "omit-formula",
+          "reason": "Displayed mathematical/calculation layout, including its formula block; literal source positions, variables and original edition remain in the source receipt, not reconstructed as prose.",
+          "sourceTreeSha256": "6740752ee3ca7325e3013e2d359e7cadbaf9552d995dbc452925c5c672fcd889"
+        }
+      ]
+    },
+    {
+      "id": "de-gii-aappo-20261204215513-fbf3e76b367d",
+      "sourceSlug": "aappo",
+      "sourceSha256": "fbf3e76b367d9f150fb98db9cd1ff29a0a0c28885ba0c4432ce2cde746b8317b",
+      "sourceTreeSha256": "f1bd3ac75c285b62d465f32270ae425543165877e9bc6856261518c18f37ede4",
+      "decisions": [
+        {
+          "case": 22,
+          "id": "de-gii-aappo-20261204215513-fbf3e76b367d",
+          "sourceSlug": "aappo",
+          "sourceSha256": "fbf3e76b367d9f150fb98db9cd1ff29a0a0c28885ba0c4432ce2cde746b8317b",
+          "sourceXPath": "/dokumente/norm[49]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "edf81e17d88bb73490ea18e4e8bba5482eed94e373aec092e716b1f06db1c74d",
+          "characters": 710,
+          "sourcePosition": "/dokumente/children/96/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "2d28ecadfdfd1758cbbe2224921e799215ba5ec1d73c385eafa8a3e236952b3e",
+          "decision": "retain",
+          "reason": "Plain normative prose, numbered tariff/substance list, or textual fill-in certificate/application fields without a table grid, diagram or displayed equation. Signature separators and dotted fields do not alone make a table.",
+          "sourceTreeSha256": "f1bd3ac75c285b62d465f32270ae425543165877e9bc6856261518c18f37ede4"
+        },
+        {
+          "case": 23,
+          "id": "de-gii-aappo-20261204215513-fbf3e76b367d",
+          "sourceSlug": "aappo",
+          "sourceSha256": "fbf3e76b367d9f150fb98db9cd1ff29a0a0c28885ba0c4432ce2cde746b8317b",
+          "sourceXPath": "/dokumente/norm[50]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "0aee8a4eae5c02cf407e2eeee6c7d60591ff8e383283215b63bfda18c66d1049",
+          "characters": 710,
+          "sourcePosition": "/dokumente/children/98/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "28ab618d83934751189450b9aad6b04e64aa299224c7d100f9064bda7c053c93",
+          "decision": "retain",
+          "reason": "Plain normative prose, numbered tariff/substance list, or textual fill-in certificate/application fields without a table grid, diagram or displayed equation. Signature separators and dotted fields do not alone make a table.",
+          "sourceTreeSha256": "f1bd3ac75c285b62d465f32270ae425543165877e9bc6856261518c18f37ede4"
+        },
+        {
+          "case": 24,
+          "id": "de-gii-aappo-20261204215513-fbf3e76b367d",
+          "sourceSlug": "aappo",
+          "sourceSha256": "fbf3e76b367d9f150fb98db9cd1ff29a0a0c28885ba0c4432ce2cde746b8317b",
+          "sourceXPath": "/dokumente/norm[53]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "05d5eb25574fc51bb15443aad1ca95e5a69462e7c834f9749a18f22f3d428247",
+          "characters": 456,
+          "sourcePosition": "/dokumente/children/104/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "8a285e88182bd5bb7b747a139c46e3b9e9b167aeb11cf6ac0208528e0ee59f3f",
+          "decision": "retain",
+          "reason": "Plain normative prose, numbered tariff/substance list, or textual fill-in certificate/application fields without a table grid, diagram or displayed equation. Signature separators and dotted fields do not alone make a table.",
+          "sourceTreeSha256": "f1bd3ac75c285b62d465f32270ae425543165877e9bc6856261518c18f37ede4"
+        },
+        {
+          "case": 25,
+          "id": "de-gii-aappo-20261204215513-fbf3e76b367d",
+          "sourceSlug": "aappo",
+          "sourceSha256": "fbf3e76b367d9f150fb98db9cd1ff29a0a0c28885ba0c4432ce2cde746b8317b",
+          "sourceXPath": "/dokumente/norm[54]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "b070c4889c1f17cf270959446feb51c3aae1837a029c7b2e300c3b6f1bdaff68",
+          "characters": 853,
+          "sourcePosition": "/dokumente/children/106/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "f4bc45fc335d683bef17c390d243c1a57c60006f3f6d2d243fca952c80e892d1",
+          "decision": "retain",
+          "reason": "Plain normative prose, numbered tariff/substance list, or textual fill-in certificate/application fields without a table grid, diagram or displayed equation. Signature separators and dotted fields do not alone make a table.",
+          "sourceTreeSha256": "f1bd3ac75c285b62d465f32270ae425543165877e9bc6856261518c18f37ede4"
+        },
+        {
+          "case": 26,
+          "id": "de-gii-aappo-20261204215513-fbf3e76b367d",
+          "sourceSlug": "aappo",
+          "sourceSha256": "fbf3e76b367d9f150fb98db9cd1ff29a0a0c28885ba0c4432ce2cde746b8317b",
+          "sourceXPath": "/dokumente/norm[56]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "5b9041968f11990227699b0fbec92529f6090814152c9405efba3f5f51fee55d",
+          "characters": 1057,
+          "sourcePosition": "/dokumente/children/110/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "7f3053b69b355b368a62421196f3fbc70523c0c01226df3f924b92bf099a3c95",
+          "decision": "retain",
+          "reason": "Plain normative prose, numbered tariff/substance list, or textual fill-in certificate/application fields without a table grid, diagram or displayed equation. Signature separators and dotted fields do not alone make a table.",
+          "sourceTreeSha256": "f1bd3ac75c285b62d465f32270ae425543165877e9bc6856261518c18f37ede4"
+        },
+        {
+          "case": 27,
+          "id": "de-gii-aappo-20261204215513-fbf3e76b367d",
+          "sourceSlug": "aappo",
+          "sourceSha256": "fbf3e76b367d9f150fb98db9cd1ff29a0a0c28885ba0c4432ce2cde746b8317b",
+          "sourceXPath": "/dokumente/norm[57]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "c44ea5b5c9e2422cc1e046782c5f6441751da60a7647ff622fd566ed4ac15c7d",
+          "characters": 813,
+          "sourcePosition": "/dokumente/children/112/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "92116f3f1af62de953c1122f288580e5e259983fb4c810ed4c9b06e19addebd4",
+          "decision": "retain",
+          "reason": "Plain normative prose, numbered tariff/substance list, or textual fill-in certificate/application fields without a table grid, diagram or displayed equation. Signature separators and dotted fields do not alone make a table.",
+          "sourceTreeSha256": "f1bd3ac75c285b62d465f32270ae425543165877e9bc6856261518c18f37ede4"
+        },
+        {
+          "case": 28,
+          "id": "de-gii-aappo-20261204215513-fbf3e76b367d",
+          "sourceSlug": "aappo",
+          "sourceSha256": "fbf3e76b367d9f150fb98db9cd1ff29a0a0c28885ba0c4432ce2cde746b8317b",
+          "sourceXPath": "/dokumente/norm[58]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "17c0cb57f988c7281a737b3a7d04fafd5da7f77263ed64cc39385c4a3f2c23ec",
+          "characters": 652,
+          "sourcePosition": "/dokumente/children/114/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "92f36d273ae714a3ac423d73687c3c932f3ce11daa17678637d63cdc0a685663",
+          "decision": "retain",
+          "reason": "Plain normative prose, numbered tariff/substance list, or textual fill-in certificate/application fields without a table grid, diagram or displayed equation. Signature separators and dotted fields do not alone make a table.",
+          "sourceTreeSha256": "f1bd3ac75c285b62d465f32270ae425543165877e9bc6856261518c18f37ede4"
+        },
+        {
+          "case": 29,
+          "id": "de-gii-aappo-20261204215513-fbf3e76b367d",
+          "sourceSlug": "aappo",
+          "sourceSha256": "fbf3e76b367d9f150fb98db9cd1ff29a0a0c28885ba0c4432ce2cde746b8317b",
+          "sourceXPath": "/dokumente/norm[63]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "40436ab3da05c82290bac2d3ec2a8028e407ad4e75684c8e588944d71bf6a236",
+          "characters": 517,
+          "sourcePosition": "/dokumente/children/124/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "3aaa7d8fbb0d9ed99cea630f62a13e5d1083ab00dc01a52d45392f3b8d208abc",
+          "decision": "retain",
+          "reason": "Plain normative prose, numbered tariff/substance list, or textual fill-in certificate/application fields without a table grid, diagram or displayed equation. Signature separators and dotted fields do not alone make a table.",
+          "sourceTreeSha256": "f1bd3ac75c285b62d465f32270ae425543165877e9bc6856261518c18f37ede4"
+        }
+      ]
+    },
+    {
+      "id": "de-gii--appro-2002-20261204215517-a1082e027fbd",
+      "sourceSlug": "_appro_2002",
+      "sourceSha256": "a1082e027fbded69cf987df30acd95144f9c1624b44a6ac155a1056a0eb891a7",
+      "sourceTreeSha256": "b9c88c702627ef60f2a41e281dc6a103b92deceefd5c3d0fedeee5ebaf5f14ff",
+      "decisions": [
+        {
+          "case": 30,
+          "id": "de-gii--appro-2002-20261204215517-a1082e027fbd",
+          "sourceSlug": "_appro_2002",
+          "sourceSha256": "a1082e027fbded69cf987df30acd95144f9c1624b44a6ac155a1056a0eb891a7",
+          "sourceXPath": "/dokumente/norm[79]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "419d55da7930eef3febe48babb9089aadbc30a0d4b9f7febfb92305bb77c76e7",
+          "characters": 879,
+          "sourcePosition": "/dokumente/children/156/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "ee4d175fd9242a654ac7e68e3b07ffe51f5d927adee4fa10f7a8970f8695dc2c",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "b9c88c702627ef60f2a41e281dc6a103b92deceefd5c3d0fedeee5ebaf5f14ff"
+        },
+        {
+          "case": 31,
+          "id": "de-gii--appro-2002-20261204215517-a1082e027fbd",
+          "sourceSlug": "_appro_2002",
+          "sourceSha256": "a1082e027fbded69cf987df30acd95144f9c1624b44a6ac155a1056a0eb891a7",
+          "sourceXPath": "/dokumente/norm[79]/textdaten[1]/text[1]/Content[1]/P[1]/pre[2]",
+          "preTextSha256": "1bc2f49fc2cc468ac2c461fecf3717273fc5bcc052b9e14b89f2a168a0a97622",
+          "characters": 377,
+          "sourcePosition": "/dokumente/children/156/children/1/children/0/children/0/children/0/children/6",
+          "subtreeSha256": "60ee3b9b210f53f74a170801cfe4710916b02a4d7c1810cfe8c76b2e64b7ad6d",
+          "decision": "retain",
+          "reason": "Plain normative prose, numbered tariff/substance list, or textual fill-in certificate/application fields without a table grid, diagram or displayed equation. Signature separators and dotted fields do not alone make a table.",
+          "sourceTreeSha256": "b9c88c702627ef60f2a41e281dc6a103b92deceefd5c3d0fedeee5ebaf5f14ff"
+        },
+        {
+          "case": 32,
+          "id": "de-gii--appro-2002-20261204215517-a1082e027fbd",
+          "sourceSlug": "_appro_2002",
+          "sourceSha256": "a1082e027fbded69cf987df30acd95144f9c1624b44a6ac155a1056a0eb891a7",
+          "sourceXPath": "/dokumente/norm[84]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "94959487744fdea4ced7cb3bae2a8ae080aa5b69314ddedc400dbc9b1e69f40c",
+          "characters": 1179,
+          "sourcePosition": "/dokumente/children/166/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "32959a831cc87be88f1366896ad956eb5468787e189ac4c7e42eedad9cd4ed0f",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "b9c88c702627ef60f2a41e281dc6a103b92deceefd5c3d0fedeee5ebaf5f14ff"
+        },
+        {
+          "case": 33,
+          "id": "de-gii--appro-2002-20261204215517-a1082e027fbd",
+          "sourceSlug": "_appro_2002",
+          "sourceSha256": "a1082e027fbded69cf987df30acd95144f9c1624b44a6ac155a1056a0eb891a7",
+          "sourceXPath": "/dokumente/norm[85]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "60d8676ae00838f199729381d25ae5b0ac68a0d3a31200021356dd83538d4ec4",
+          "characters": 1038,
+          "sourcePosition": "/dokumente/children/168/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "71dc2a3bf0accc19dd654ba0d57ea9dc3208a88db10d646939875e50d2c9328f",
+          "decision": "retain",
+          "reason": "Plain normative prose, numbered tariff/substance list, or textual fill-in certificate/application fields without a table grid, diagram or displayed equation. Signature separators and dotted fields do not alone make a table.",
+          "sourceTreeSha256": "b9c88c702627ef60f2a41e281dc6a103b92deceefd5c3d0fedeee5ebaf5f14ff"
+        },
+        {
+          "case": 34,
+          "id": "de-gii--appro-2002-20261204215517-a1082e027fbd",
+          "sourceSlug": "_appro_2002",
+          "sourceSha256": "a1082e027fbded69cf987df30acd95144f9c1624b44a6ac155a1056a0eb891a7",
+          "sourceXPath": "/dokumente/norm[86]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "50d3a8a409b6d3f5ae120a1a8615e401e785ddd0d0ea30419aa14b4ad915f195",
+          "characters": 1983,
+          "sourcePosition": "/dokumente/children/170/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "ef5218711e70b91387bc64a362a478734cbbe766135e5a709b7dfbacc70987d7",
+          "decision": "retain",
+          "reason": "Plain normative prose, numbered tariff/substance list, or textual fill-in certificate/application fields without a table grid, diagram or displayed equation. Signature separators and dotted fields do not alone make a table.",
+          "sourceTreeSha256": "b9c88c702627ef60f2a41e281dc6a103b92deceefd5c3d0fedeee5ebaf5f14ff"
+        },
+        {
+          "case": 35,
+          "id": "de-gii--appro-2002-20261204215517-a1082e027fbd",
+          "sourceSlug": "_appro_2002",
+          "sourceSha256": "a1082e027fbded69cf987df30acd95144f9c1624b44a6ac155a1056a0eb891a7",
+          "sourceXPath": "/dokumente/norm[87]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "c0368ea60fba887329fb4de37f2571e9710c10f5c3c6b9b7b1a2549d03b705f9",
+          "characters": 2086,
+          "sourcePosition": "/dokumente/children/172/children/1/children/0/children/0/children/0/children/2",
+          "subtreeSha256": "5cc4a667171d41dcb7b2f64b0654d07bf02efb9ab6a62d1bee9f9d251ff901d6",
+          "decision": "retain",
+          "reason": "Plain normative prose, numbered tariff/substance list, or textual fill-in certificate/application fields without a table grid, diagram or displayed equation. Signature separators and dotted fields do not alone make a table.",
+          "sourceTreeSha256": "b9c88c702627ef60f2a41e281dc6a103b92deceefd5c3d0fedeee5ebaf5f14ff"
+        },
+        {
+          "case": 36,
+          "id": "de-gii--appro-2002-20261204215517-a1082e027fbd",
+          "sourceSlug": "_appro_2002",
+          "sourceSha256": "a1082e027fbded69cf987df30acd95144f9c1624b44a6ac155a1056a0eb891a7",
+          "sourceXPath": "/dokumente/norm[90]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "1bca262034e13f6014bc2cb0ed20f3d3e7336c161ff1eed18df728f2ce01616a",
+          "characters": 1257,
+          "sourcePosition": "/dokumente/children/178/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "652370d2454793a6901e4285af40c2a9c3c334c1495b228c60545b54bbd2d101",
+          "decision": "retain",
+          "reason": "Plain normative prose, numbered tariff/substance list, or textual fill-in certificate/application fields without a table grid, diagram or displayed equation. Signature separators and dotted fields do not alone make a table.",
+          "sourceTreeSha256": "b9c88c702627ef60f2a41e281dc6a103b92deceefd5c3d0fedeee5ebaf5f14ff"
+        },
+        {
+          "case": 37,
+          "id": "de-gii--appro-2002-20261204215517-a1082e027fbd",
+          "sourceSlug": "_appro_2002",
+          "sourceSha256": "a1082e027fbded69cf987df30acd95144f9c1624b44a6ac155a1056a0eb891a7",
+          "sourceXPath": "/dokumente/norm[94]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "fe339098b350fae52d49dfff52782ba31df44949c685466369f16e5818eec076",
+          "characters": 642,
+          "sourcePosition": "/dokumente/children/186/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "7fe30fe5796befdb263c0481be63b6594ffe6c520791116211d9c51977cc0e8f",
+          "decision": "retain",
+          "reason": "Plain normative prose, numbered tariff/substance list, or textual fill-in certificate/application fields without a table grid, diagram or displayed equation. Signature separators and dotted fields do not alone make a table.",
+          "sourceTreeSha256": "b9c88c702627ef60f2a41e281dc6a103b92deceefd5c3d0fedeee5ebaf5f14ff"
+        }
+      ]
+    },
+    {
+      "id": "de-gii-zo--rzte-20250224223002-20b077d4107f",
+      "sourceSlug": "zo-_rzte",
+      "sourceSha256": "20b077d4107fbd82c2b663aa136bdbdb2d0f691bce5cfe5f101e6a18ba8739c3",
+      "sourceTreeSha256": "86ab1363ac234e0b2e94ae5d71501c1568311f224a5b47af0c8b6484985fc619",
+      "decisions": [
+        {
+          "case": 38,
+          "id": "de-gii-zo--rzte-20250224223002-20b077d4107f",
+          "sourceSlug": "zo-_rzte",
+          "sourceSha256": "20b077d4107fbd82c2b663aa136bdbdb2d0f691bce5cfe5f101e6a18ba8739c3",
+          "sourceXPath": "/dokumente/norm[75]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "08fa25340a095087d5b49465e80b290901fbe2ea8de254c26095af0badd0801b",
+          "characters": 1768,
+          "sourcePosition": "/dokumente/children/148/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "1d9eeb976eb97db22bbe22906ec30037016b360c7dd6c9c6d4ac36066bab6987",
+          "decision": "retain",
+          "reason": "Plain normative prose, numbered tariff/substance list, or textual fill-in certificate/application fields without a table grid, diagram or displayed equation. Signature separators and dotted fields do not alone make a table.",
+          "sourceTreeSha256": "86ab1363ac234e0b2e94ae5d71501c1568311f224a5b47af0c8b6484985fc619"
+        }
+      ]
+    },
+    {
+      "id": "de-gii-spiritv-20260506175100-725172e491f5",
+      "sourceSlug": "spiritv",
+      "sourceSha256": "725172e491f5d45e3ab2dc888a814226b0b7d5f7f21ea4b8f9cf3606a2aca7fa",
+      "sourceTreeSha256": "731c224b3fe3e4c3e289e390adfa17f6547c05c3c424c2ad2518b921d2ce2630",
+      "decisions": [
+        {
+          "case": 39,
+          "id": "de-gii-spiritv-20260506175100-725172e491f5",
+          "sourceSlug": "spiritv",
+          "sourceSha256": "725172e491f5d45e3ab2dc888a814226b0b7d5f7f21ea4b8f9cf3606a2aca7fa",
+          "sourceXPath": "/dokumente/norm[20]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "9f3991b6e675ab33f58d31dffd3a11ac5e0a3b7091702026db6506eabf526c66",
+          "characters": 2290,
+          "sourcePosition": "/dokumente/children/38/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "795834d52e7e0fd74acdc1fa211c6922a670c6b85a7cba619620f3a522ba3ba4",
+          "decision": "retain",
+          "reason": "Plain normative prose, numbered tariff/substance list, or textual fill-in certificate/application fields without a table grid, diagram or displayed equation. Signature separators and dotted fields do not alone make a table.",
+          "sourceTreeSha256": "731c224b3fe3e4c3e289e390adfa17f6547c05c3c424c2ad2518b921d2ce2630"
+        }
+      ]
+    },
+    {
+      "id": "de-gii-altholzv-20200928212514-6c49b84fe2d5",
+      "sourceSlug": "altholzv",
+      "sourceSha256": "6c49b84fe2d57ef39b6c82aeeb3568ef4c1599545e580ee66873d2175bfa1b4b",
+      "sourceTreeSha256": "5d74c5c7f23728153f3601180cadbd690932fb29ee05c50b977a9561e2d8fcce",
+      "decisions": [
+        {
+          "case": 40,
+          "id": "de-gii-altholzv-20200928212514-6c49b84fe2d5",
+          "sourceSlug": "altholzv",
+          "sourceSha256": "6c49b84fe2d57ef39b6c82aeeb3568ef4c1599545e580ee66873d2175bfa1b4b",
+          "sourceXPath": "/dokumente/norm[20]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "f8a684cb423fe27f913f66a71670677a9aa1f94464506ffca1b2f465374a4343",
+          "characters": 10224,
+          "sourcePosition": "/dokumente/children/38/children/1/children/0/children/0/children/0/children/4",
+          "subtreeSha256": "7bc4d82592e57d399113e063cb976017871b1b43f10572703fd7b88546d6e1df",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "5d74c5c7f23728153f3601180cadbd690932fb29ee05c50b977a9561e2d8fcce"
+        }
+      ]
+    },
+    {
+      "id": "de-gii-ampreisv-20261109215514-e965faccb47a",
+      "sourceSlug": "ampreisv",
+      "sourceSha256": "e965faccb47a94a06df47b01de048fb88dab28b6392fc00b49746590d105169a",
+      "sourceTreeSha256": "f9a25b28112c301c5ee826ab6d749eaeffb29fbb82320a9d61fcb37b01e93cb1",
+      "decisions": [
+        {
+          "case": 41,
+          "id": "de-gii-ampreisv-20261109215514-e965faccb47a",
+          "sourceSlug": "ampreisv",
+          "sourceSha256": "e965faccb47a94a06df47b01de048fb88dab28b6392fc00b49746590d105169a",
+          "sourceXPath": "/dokumente/norm[8]/textdaten[1]/text[1]/Content[1]/P[3]/pre[1]",
+          "preTextSha256": "1a328a8df1dd276f8dd15cdef009220b0219bcc103cf9b9392e99486ac25bf9f",
+          "characters": 1102,
+          "sourcePosition": "/dokumente/children/14/children/1/children/0/children/0/children/2/children/2",
+          "subtreeSha256": "0a3eaff12597be789e8edc250db13fdb116933095de9bef9674ce1e93f5b3cc3",
+          "decision": "retain",
+          "reason": "Plain normative prose, numbered tariff/substance list, or textual fill-in certificate/application fields without a table grid, diagram or displayed equation. Signature separators and dotted fields do not alone make a table.",
+          "sourceTreeSha256": "f9a25b28112c301c5ee826ab6d749eaeffb29fbb82320a9d61fcb37b01e93cb1"
+        }
+      ]
+    },
+    {
+      "id": "de-gii-amsachkv-20130405125156-200a6437a28f",
+      "sourceSlug": "amsachkv",
+      "sourceSha256": "200a6437a28ff5ded7095e50cb5540110102bc4e72e817ec8af603ac44ec3e52",
+      "sourceTreeSha256": "dc07462827e3d2a4a8d37460dba7666af6afec3cf6943c277ee452717561fa15",
+      "decisions": [
+        {
+          "case": 42,
+          "id": "de-gii-amsachkv-20130405125156-200a6437a28f",
+          "sourceSlug": "amsachkv",
+          "sourceSha256": "200a6437a28ff5ded7095e50cb5540110102bc4e72e817ec8af603ac44ec3e52",
+          "sourceXPath": "/dokumente/norm[17]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "5ce361f45da4b6f0c14c8989de12517474a8fd18338ca4460048ef0f99bcfafe",
+          "characters": 722,
+          "sourcePosition": "/dokumente/children/32/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "27dc46f8af2e89fa60717a870c930cbac85280f641ad0f0eb74fbc4a57fecbd9",
+          "decision": "retain",
+          "reason": "Plain normative prose, numbered tariff/substance list, or textual fill-in certificate/application fields without a table grid, diagram or displayed equation. Signature separators and dotted fields do not alone make a table.",
+          "sourceTreeSha256": "dc07462827e3d2a4a8d37460dba7666af6afec3cf6943c277ee452717561fa15"
+        }
+      ]
+    },
+    {
+      "id": "de-gii-amverkrv-20260506175018-021874c951b3",
+      "sourceSlug": "amverkrv",
+      "sourceSha256": "021874c951b3f990fc401332fb303d2472241c813d82334ea61ff0dc24fa9bdd",
+      "sourceTreeSha256": "4982d33363a88e75bf514ae7e8607d9fc26243464dd0794b3477662334947eba",
+      "decisions": [
+        {
+          "case": 43,
+          "id": "de-gii-amverkrv-20260506175018-021874c951b3",
+          "sourceSlug": "amverkrv",
+          "sourceSha256": "021874c951b3f990fc401332fb303d2472241c813d82334ea61ff0dc24fa9bdd",
+          "sourceXPath": "/dokumente/norm[16]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "5f279ff66b34df16f2f76f0f1b2cf53310074fd0b62ea0301a048c7887648116",
+          "characters": 12943,
+          "sourcePosition": "/dokumente/children/30/children/1/children/0/children/0/children/0/children/2",
+          "subtreeSha256": "1ec2dd8a59b9554b897a8ff4473b1e18b60890704e090a1e3859ca9b6149b979",
+          "decision": "retain",
+          "reason": "Plain normative prose, numbered tariff/substance list, or textual fill-in certificate/application fields without a table grid, diagram or displayed equation. Signature separators and dotted fields do not alone make a table.",
+          "sourceTreeSha256": "4982d33363a88e75bf514ae7e8607d9fc26243464dd0794b3477662334947eba"
+        }
+      ]
+    },
+    {
+      "id": "de-gii-arbschg-20260506174606-bf261fccdb25",
+      "sourceSlug": "arbschg",
+      "sourceSha256": "bf261fccdb25642cac19eaa9640b6aff2c3da2bc4756e2ec0c230684867c28c7",
+      "sourceTreeSha256": "3705a14a6fdf4bcebd3a994ede1058abb07a81c9c6b6c072756bb1f7ee0a8b69",
+      "decisions": [
+        {
+          "case": 44,
+          "id": "de-gii-arbschg-20260506174606-bf261fccdb25",
+          "sourceSlug": "arbschg",
+          "sourceSha256": "bf261fccdb25642cac19eaa9640b6aff2c3da2bc4756e2ec0c230684867c28c7",
+          "sourceXPath": "/dokumente/norm[1]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "characters": 0,
+          "sourcePosition": "/dokumente/children/0/children/1/children/0/children/0/children/0/children/1",
+          "subtreeSha256": "6f65f8796ad1fb24bd944ef18827b4818ca0447111275c52e290222a22aab617",
+          "decision": "retain",
+          "reason": "Empty node retained.",
+          "sourceTreeSha256": "3705a14a6fdf4bcebd3a994ede1058abb07a81c9c6b6c072756bb1f7ee0a8b69"
+        }
+      ]
+    },
+    {
+      "id": "de-gii-bab-kabgv-20230308213034-9a740122b9d5",
+      "sourceSlug": "bab-kabgv",
+      "sourceSha256": "9a740122b9d59b57c78a8d42c07b975232744e5e01133297e890e4d01ba0c0e8",
+      "sourceTreeSha256": "c29dc4f43dbfb9d4643d00888f3d4bf8946d2840d0768068bf1616f9ee5f4c0b",
+      "decisions": [
+        {
+          "case": 45,
+          "id": "de-gii-bab-kabgv-20230308213034-9a740122b9d5",
+          "sourceSlug": "bab-kabgv",
+          "sourceSha256": "9a740122b9d59b57c78a8d42c07b975232744e5e01133297e890e4d01ba0c0e8",
+          "sourceXPath": "/dokumente/norm[9]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "5d88c38262e508a5f83a07c5f6016e988e6587021660384da0d6c00180ce6c73",
+          "characters": 1518,
+          "sourcePosition": "/dokumente/children/16/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "efdc6fa75a75728cad7541f8e822bbf1bad0ff62ab04977d91bcdfec0d6265f8",
+          "decision": "omit-formula",
+          "reason": "Displayed mathematical/calculation layout, including its formula block; literal source positions, variables and original edition remain in the source receipt, not reconstructed as prose.",
+          "sourceTreeSha256": "c29dc4f43dbfb9d4643d00888f3d4bf8946d2840d0768068bf1616f9ee5f4c0b"
+        }
+      ]
+    },
+    {
+      "id": "de-gii-bavbvo-20260506175449-b8bd7fa5e6bb",
+      "sourceSlug": "bavbvo",
+      "sourceSha256": "b8bd7fa5e6bba4e6e0071f3b78e85d5bf17f4c90b52fd7e00f2cfe0d8462b3dd",
+      "sourceTreeSha256": "aeae66870395284f83951d1b2701f876422b83a77380caaf722ad79320609def",
+      "decisions": [
+        {
+          "case": 46,
+          "id": "de-gii-bavbvo-20260506175449-b8bd7fa5e6bb",
+          "sourceSlug": "bavbvo",
+          "sourceSha256": "b8bd7fa5e6bba4e6e0071f3b78e85d5bf17f4c90b52fd7e00f2cfe0d8462b3dd",
+          "sourceXPath": "/dokumente/norm[11]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "0fff4316c8126a02674e68dc59bc2e872b90f15172206e3c85fbfb2785a507d5",
+          "characters": 2611,
+          "sourcePosition": "/dokumente/children/20/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "81934979b0b82104df93033c39d3853419a414d9f3053f5a8d85631a11b89fd7",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "aeae66870395284f83951d1b2701f876422b83a77380caaf722ad79320609def"
+        },
+        {
+          "case": 47,
+          "id": "de-gii-bavbvo-20260506175449-b8bd7fa5e6bb",
+          "sourceSlug": "bavbvo",
+          "sourceSha256": "b8bd7fa5e6bba4e6e0071f3b78e85d5bf17f4c90b52fd7e00f2cfe0d8462b3dd",
+          "sourceXPath": "/dokumente/norm[12]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "034009624f8fcf4dc724c1b206b263e1428e86fbcec25843c00ff7b3611cf850",
+          "characters": 2028,
+          "sourcePosition": "/dokumente/children/22/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "237a32ac00e228cd86dcd3bb253044bedeb234d5fdb5efcfd7ad444d6e23f60b",
+          "decision": "retain",
+          "reason": "Plain normative prose, numbered tariff/substance list, or textual fill-in certificate/application fields without a table grid, diagram or displayed equation. Signature separators and dotted fields do not alone make a table.",
+          "sourceTreeSha256": "aeae66870395284f83951d1b2701f876422b83a77380caaf722ad79320609def"
+        },
+        {
+          "case": 48,
+          "id": "de-gii-bavbvo-20260506175449-b8bd7fa5e6bb",
+          "sourceSlug": "bavbvo",
+          "sourceSha256": "b8bd7fa5e6bba4e6e0071f3b78e85d5bf17f4c90b52fd7e00f2cfe0d8462b3dd",
+          "sourceXPath": "/dokumente/norm[13]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "c997a798cc2e3386ca16ba1492068fef3348a273faca739a0412c6b818c3bbef",
+          "characters": 1878,
+          "sourcePosition": "/dokumente/children/24/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "2f972cc2d033e64622437be699a7ad7cdf05331c1530f09048c57f308d3508b1",
+          "decision": "retain",
+          "reason": "Plain normative prose, numbered tariff/substance list, or textual fill-in certificate/application fields without a table grid, diagram or displayed equation. Signature separators and dotted fields do not alone make a table.",
+          "sourceTreeSha256": "aeae66870395284f83951d1b2701f876422b83a77380caaf722ad79320609def"
+        }
+      ]
+    },
+    {
+      "id": "de-gii-bedggstv-20260528215504-69524df73499",
+      "sourceSlug": "bedggstv",
+      "sourceSha256": "69524df734999503fbaec7770209bdd34cac73911760d78d9cab5c7c9f3c96e3",
+      "sourceTreeSha256": "565aecfd42c92121a1856696805631c4a56f234fd2f52ac3ff500fb128bf4101",
+      "decisions": [
+        {
+          "case": 49,
+          "id": "de-gii-bedggstv-20260528215504-69524df73499",
+          "sourceSlug": "bedggstv",
+          "sourceSha256": "69524df734999503fbaec7770209bdd34cac73911760d78d9cab5c7c9f3c96e3",
+          "sourceXPath": "/dokumente/norm[1]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "characters": 0,
+          "sourcePosition": "/dokumente/children/0/children/1/children/0/children/0/children/0/children/1",
+          "subtreeSha256": "6998986d4d65e03ce8bf2f79f04b2c4e1564977e16b95d694ead2744a77ef27e",
+          "decision": "retain",
+          "reason": "Empty node retained.",
+          "sourceTreeSha256": "565aecfd42c92121a1856696805631c4a56f234fd2f52ac3ff500fb128bf4101"
+        }
+      ]
+    },
+    {
+      "id": "de-gii-beschussv-20261102215508-728b647e475d",
+      "sourceSlug": "beschussv",
+      "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+      "sourceTreeSha256": "4fd0b96bf118859bcf49b2d88d266ef15defe243e689512c7ebf4d6baca064f8",
+      "decisions": [
+        {
+          "case": 50,
+          "id": "de-gii-beschussv-20261102215508-728b647e475d",
+          "sourceSlug": "beschussv",
+          "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+          "sourceXPath": "/dokumente/norm[64]/textdaten[1]/text[1]/Content[1]/P[7]/DL[4]/DD[1]/LA[2]/pre[1]",
+          "preTextSha256": "485ad050ca07c30c730f18769d0831c8764339d07a06cb4de121904b14e6a81a",
+          "characters": 351,
+          "sourcePosition": "/dokumente/children/126/children/1/children/0/children/0/children/6/children/3/children/1/children/1/children/1",
+          "subtreeSha256": "ff465cade8162dbbe9aa6325f893557ddc06963c0a536058f5520d1f290a48fa",
+          "decision": "omit-formula",
+          "reason": "Displayed mathematical/calculation layout, including its formula block; literal source positions, variables and original edition remain in the source receipt, not reconstructed as prose.",
+          "sourceTreeSha256": "4fd0b96bf118859bcf49b2d88d266ef15defe243e689512c7ebf4d6baca064f8"
+        },
+        {
+          "case": 51,
+          "id": "de-gii-beschussv-20261102215508-728b647e475d",
+          "sourceSlug": "beschussv",
+          "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+          "sourceXPath": "/dokumente/norm[64]/textdaten[1]/text[1]/Content[1]/P[7]/DL[6]/DD[1]/LA[1]/DL[1]/DD[2]/LA[2]/pre[1]",
+          "preTextSha256": "5493c44c4e813f00daa20dce51b300011ca7b0db8c5cd7964aa975acb2568fc3",
+          "characters": 250,
+          "sourcePosition": "/dokumente/children/126/children/1/children/0/children/0/children/6/children/5/children/1/children/0/children/0/children/3/children/1/children/1",
+          "subtreeSha256": "a0ea13fbfde996449a0063290ee1220046918add65c8ebf77d92349a3b35fc92",
+          "decision": "omit-formula",
+          "reason": "Displayed mathematical/calculation layout, including its formula block; literal source positions, variables and original edition remain in the source receipt, not reconstructed as prose.",
+          "sourceTreeSha256": "4fd0b96bf118859bcf49b2d88d266ef15defe243e689512c7ebf4d6baca064f8"
+        },
+        {
+          "case": 52,
+          "id": "de-gii-beschussv-20261102215508-728b647e475d",
+          "sourceSlug": "beschussv",
+          "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+          "sourceXPath": "/dokumente/norm[64]/textdaten[1]/text[1]/Content[1]/P[7]/DL[7]/DD[1]/LA[1]/DL[1]/DD[2]/LA[2]/pre[1]",
+          "preTextSha256": "befcf97dc5a7b37bbe0d179bd82d7c8cb7bf71b40ac28da29e8bc28c0ee5ad59",
+          "characters": 137,
+          "sourcePosition": "/dokumente/children/126/children/1/children/0/children/0/children/6/children/6/children/1/children/0/children/0/children/3/children/1/children/1",
+          "subtreeSha256": "258c4663d64fabbba51ab3fa5bb8a0d7ca8521d1d89bef3e9430a6f2708b983a",
+          "decision": "omit-formula",
+          "reason": "Displayed mathematical/calculation layout, including its formula block; literal source positions, variables and original edition remain in the source receipt, not reconstructed as prose.",
+          "sourceTreeSha256": "4fd0b96bf118859bcf49b2d88d266ef15defe243e689512c7ebf4d6baca064f8"
+        },
+        {
+          "case": 53,
+          "id": "de-gii-beschussv-20261102215508-728b647e475d",
+          "sourceSlug": "beschussv",
+          "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+          "sourceXPath": "/dokumente/norm[64]/textdaten[1]/text[1]/Content[1]/P[7]/DL[8]/DD[1]/LA[1]/DL[1]/DD[2]/LA[2]/pre[1]",
+          "preTextSha256": "9bd4ad0c3ec81729dd65e182228e0dea2f5e32495692c83b4ad9521861e32ee4",
+          "characters": 349,
+          "sourcePosition": "/dokumente/children/126/children/1/children/0/children/0/children/6/children/7/children/1/children/0/children/0/children/3/children/1/children/1",
+          "subtreeSha256": "de6ddae048e4ae2f8372eeb90195c4746965414cf99cc84b8c890911421a8a09",
+          "decision": "omit-formula",
+          "reason": "Displayed mathematical/calculation layout, including its formula block; literal source positions, variables and original edition remain in the source receipt, not reconstructed as prose.",
+          "sourceTreeSha256": "4fd0b96bf118859bcf49b2d88d266ef15defe243e689512c7ebf4d6baca064f8"
+        },
+        {
+          "case": 54,
+          "id": "de-gii-beschussv-20261102215508-728b647e475d",
+          "sourceSlug": "beschussv",
+          "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+          "sourceXPath": "/dokumente/norm[64]/textdaten[1]/text[1]/Content[1]/P[7]/DL[10]/DD[1]/LA[1]/DL[1]/DD[2]/LA[2]/pre[1]",
+          "preTextSha256": "27d7f0cb3825edbf4171a05828dbf0f2a3228b25a8ecd00a4dc0f4cd2cbfe3a3",
+          "characters": 137,
+          "sourcePosition": "/dokumente/children/126/children/1/children/0/children/0/children/6/children/9/children/1/children/0/children/0/children/3/children/1/children/1",
+          "subtreeSha256": "ea73e6ce65d4ad87868a5756c7c889ab95d738bec5a0dc7fe7f586645ca3376f",
+          "decision": "omit-formula",
+          "reason": "Displayed mathematical/calculation layout, including its formula block; literal source positions, variables and original edition remain in the source receipt, not reconstructed as prose.",
+          "sourceTreeSha256": "4fd0b96bf118859bcf49b2d88d266ef15defe243e689512c7ebf4d6baca064f8"
+        },
+        {
+          "case": 55,
+          "id": "de-gii-beschussv-20261102215508-728b647e475d",
+          "sourceSlug": "beschussv",
+          "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+          "sourceXPath": "/dokumente/norm[64]/textdaten[1]/text[1]/Content[1]/P[7]/pre[1]",
+          "preTextSha256": "ad5c7babd33e02bbec4bfe97e3da24f3d4544d824d99d463b686c7d0a897867c",
+          "characters": 237,
+          "sourcePosition": "/dokumente/children/126/children/1/children/0/children/0/children/6/children/12",
+          "subtreeSha256": "4b64b251d031012c75bbcf78d2e80eeca880bd1dcfa41a529c5f23fc7d5df632",
+          "decision": "omit-formula",
+          "reason": "Displayed mathematical/calculation layout, including its formula block; literal source positions, variables and original edition remain in the source receipt, not reconstructed as prose.",
+          "sourceTreeSha256": "4fd0b96bf118859bcf49b2d88d266ef15defe243e689512c7ebf4d6baca064f8"
+        },
+        {
+          "case": 56,
+          "id": "de-gii-beschussv-20261102215508-728b647e475d",
+          "sourceSlug": "beschussv",
+          "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+          "sourceXPath": "/dokumente/norm[64]/textdaten[1]/text[1]/Content[1]/P[7]/pre[2]",
+          "preTextSha256": "faa2e52f586ca22ba61e11f142406706aa3caa6457997e0a408b8e712ea48690",
+          "characters": 137,
+          "sourcePosition": "/dokumente/children/126/children/1/children/0/children/0/children/6/children/15",
+          "subtreeSha256": "2d42d7b1a0eea04832b2b9989ffe83e358a3d415549404895165ca564713c63c",
+          "decision": "omit-formula",
+          "reason": "Displayed mathematical/calculation layout, including its formula block; literal source positions, variables and original edition remain in the source receipt, not reconstructed as prose.",
+          "sourceTreeSha256": "4fd0b96bf118859bcf49b2d88d266ef15defe243e689512c7ebf4d6baca064f8"
+        },
+        {
+          "case": 57,
+          "id": "de-gii-beschussv-20261102215508-728b647e475d",
+          "sourceSlug": "beschussv",
+          "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+          "sourceXPath": "/dokumente/norm[64]/textdaten[1]/text[1]/Content[1]/P[7]/pre[3]",
+          "preTextSha256": "88d924d97d5b4dd00aa46a5af2e66362fd7eaddccda3befb16f7247bfc9fab14",
+          "characters": 186,
+          "sourcePosition": "/dokumente/children/126/children/1/children/0/children/0/children/6/children/18",
+          "subtreeSha256": "8f67df7faf300079141e7ec1760074355438b638ba9cfd49144dccac72bef9fe",
+          "decision": "omit-formula",
+          "reason": "Displayed mathematical/calculation layout, including its formula block; literal source positions, variables and original edition remain in the source receipt, not reconstructed as prose.",
+          "sourceTreeSha256": "4fd0b96bf118859bcf49b2d88d266ef15defe243e689512c7ebf4d6baca064f8"
+        },
+        {
+          "case": 58,
+          "id": "de-gii-beschussv-20261102215508-728b647e475d",
+          "sourceSlug": "beschussv",
+          "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+          "sourceXPath": "/dokumente/norm[64]/textdaten[1]/text[1]/Content[1]/P[9]/pre[1]",
+          "preTextSha256": "6eff2a4e0f90fecf8ac283b9ea858a073d0759eb09be4eee3c20c8a07c0fa36b",
+          "characters": 426,
+          "sourcePosition": "/dokumente/children/126/children/1/children/0/children/0/children/8/children/8",
+          "subtreeSha256": "b43a2b832b170be75e8f0a8fb8bc188637b7fd9e4b1a1a40800958b92547e57d",
+          "decision": "omit-formula",
+          "reason": "Displayed mathematical/calculation layout, including its formula block; literal source positions, variables and original edition remain in the source receipt, not reconstructed as prose.",
+          "sourceTreeSha256": "4fd0b96bf118859bcf49b2d88d266ef15defe243e689512c7ebf4d6baca064f8"
+        },
+        {
+          "case": 59,
+          "id": "de-gii-beschussv-20261102215508-728b647e475d",
+          "sourceSlug": "beschussv",
+          "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+          "sourceXPath": "/dokumente/norm[66]/textdaten[1]/text[1]/Content[1]/P[5]/DL[1]/DD[1]/LA[2]/pre[1]",
+          "preTextSha256": "01767438f0f7b3c202ea0ea3f7a8e3e1b2bed6fc039ac251e82d961b18576c56",
+          "characters": 116,
+          "sourcePosition": "/dokumente/children/130/children/1/children/0/children/0/children/4/children/0/children/1/children/1/children/1",
+          "subtreeSha256": "d37cbd30028b64bec0d6c7ea237ff2a6bf123346e72954e8ef89f3b213ad6196",
+          "decision": "omit-formula",
+          "reason": "Displayed mathematical/calculation layout, including its formula block; literal source positions, variables and original edition remain in the source receipt, not reconstructed as prose.",
+          "sourceTreeSha256": "4fd0b96bf118859bcf49b2d88d266ef15defe243e689512c7ebf4d6baca064f8"
+        }
+      ]
+    },
+    {
+      "id": "de-gii-bezeichnungsv-20130405125914-66ad9291d577",
+      "sourceSlug": "bezeichnungsv",
+      "sourceSha256": "66ad9291d577df8f7f2cc95d0cf5f860bceea2373791440e42b35d7975c1855a",
+      "sourceTreeSha256": "f74f3d6386d5b751ac499ea19a18c792c0ff8ddb3e30fea2766825d84fb799ec",
+      "decisions": [
+        {
+          "case": 60,
+          "id": "de-gii-bezeichnungsv-20130405125914-66ad9291d577",
+          "sourceSlug": "bezeichnungsv",
+          "sourceSha256": "66ad9291d577df8f7f2cc95d0cf5f860bceea2373791440e42b35d7975c1855a",
+          "sourceXPath": "/dokumente/norm[10]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "76267b9d18611b90fcb68e89f0c463ccac35f5fbc020063eb4eb6807120603ef",
+          "characters": 47,
+          "sourcePosition": "/dokumente/children/18/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "10cb284c40b87dc3a6fefdba4775dadef3d2451110c02784dce6627883ad06db",
+          "decision": "omit-figure",
+          "reason": "Stacked statutory designation-mark diagram; this is a visual mark example, not an ordinary prose list or an inferred legal amendment.",
+          "sourceTreeSha256": "f74f3d6386d5b751ac499ea19a18c792c0ff8ddb3e30fea2766825d84fb799ec"
+        }
+      ]
+    },
+    {
+      "id": "de-gii-sportbootvermv-bin2000-20260506175148-2995e2226b7f",
+      "sourceSlug": "sportbootvermv-bin2000",
+      "sourceSha256": "2995e2226b7f126b42a2bd271248254a68ab04f4447e798bda0072db1644adb1",
+      "sourceTreeSha256": "0435db4166c3a0d87cf0299b26146fbbd97a267bff8dea0000c3947e73db0782",
+      "decisions": [
+        {
+          "case": 61,
+          "id": "de-gii-sportbootvermv-bin2000-20260506175148-2995e2226b7f",
+          "sourceSlug": "sportbootvermv-bin2000",
+          "sourceSha256": "2995e2226b7f126b42a2bd271248254a68ab04f4447e798bda0072db1644adb1",
+          "sourceXPath": "/dokumente/norm[17]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "5288b20a8960497512bdf2973ed84cb12467fc5940288c6471aab4afe528d7ce",
+          "characters": 11858,
+          "sourcePosition": "/dokumente/children/32/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "c1523992b68e17f65f551dcd9fa9647dda8062553b5903a4eb53d851eeb3c8f7",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "0435db4166c3a0d87cf0299b26146fbbd97a267bff8dea0000c3947e73db0782"
+        },
+        {
+          "case": 62,
+          "id": "de-gii-sportbootvermv-bin2000-20260506175148-2995e2226b7f",
+          "sourceSlug": "sportbootvermv-bin2000",
+          "sourceSha256": "2995e2226b7f126b42a2bd271248254a68ab04f4447e798bda0072db1644adb1",
+          "sourceXPath": "/dokumente/norm[18]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "cd9bdfb1a97a18baa771781c358213831427147874421ee103c0382b2f430879",
+          "characters": 4526,
+          "sourcePosition": "/dokumente/children/34/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "38edd39816a2a3cc493da17f343f70ef7200e74211ea3d23e603bd47a5c656d3",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "0435db4166c3a0d87cf0299b26146fbbd97a267bff8dea0000c3947e73db0782"
+        },
+        {
+          "case": 63,
+          "id": "de-gii-sportbootvermv-bin2000-20260506175148-2995e2226b7f",
+          "sourceSlug": "sportbootvermv-bin2000",
+          "sourceSha256": "2995e2226b7f126b42a2bd271248254a68ab04f4447e798bda0072db1644adb1",
+          "sourceXPath": "/dokumente/norm[19]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "be1da00fce38c27bd48a8ed942d90c735cf03a7f54cea741cfea31fc9100293f",
+          "characters": 2683,
+          "sourcePosition": "/dokumente/children/36/children/1/children/0/children/0/children/1/children/1",
+          "subtreeSha256": "4282d3115686e19a4c1ba35c6a4f780ec11c81c7868c0340b83af1b3541aad93",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "0435db4166c3a0d87cf0299b26146fbbd97a267bff8dea0000c3947e73db0782"
+        }
+      ]
+    },
+    {
+      "id": "de-gii-bzblgdv-1-20260506175009-5f8204ed0295",
+      "sourceSlug": "bzblgdv_1",
+      "sourceSha256": "5f8204ed02953f7afa6bfc6d17eeb4bacbcde923cb943857403574cb29f87f62",
+      "sourceTreeSha256": "f242fd73622000cbd6b8be5a145eeb297607bd3552bd3f88374373d76fb484dc",
+      "decisions": [
+        {
+          "case": 64,
+          "id": "de-gii-bzblgdv-1-20260506175009-5f8204ed0295",
+          "sourceSlug": "bzblgdv_1",
+          "sourceSha256": "5f8204ed02953f7afa6bfc6d17eeb4bacbcde923cb943857403574cb29f87f62",
+          "sourceXPath": "/dokumente/norm[6]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "2c714635b5ddb7d95262e0937dd7903c4a5e47685584b3381036b7a2020d3b4c",
+          "characters": 1821,
+          "sourcePosition": "/dokumente/children/10/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "ecac6c13f87fe5d81853ccbe865a62598f72f0bb7e64208a92df8a18a70a0a29",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "f242fd73622000cbd6b8be5a145eeb297607bd3552bd3f88374373d76fb484dc"
+        }
+      ]
+    },
+    {
+      "id": "de-gii-chemgiftinfov-20260506174930-77236713bd6d",
+      "sourceSlug": "chemgiftinfov",
+      "sourceSha256": "77236713bd6db4d55ced832d520e775c3d77a60864e8acdf32449326e861c75a",
+      "sourceTreeSha256": "0d1134eda90d2777c88328f1591e52689225038c4c705a2218628aca28528cad",
+      "decisions": [
+        {
+          "case": 65,
+          "id": "de-gii-chemgiftinfov-20260506174930-77236713bd6d",
+          "sourceSlug": "chemgiftinfov",
+          "sourceSha256": "77236713bd6db4d55ced832d520e775c3d77a60864e8acdf32449326e861c75a",
+          "sourceXPath": "/dokumente/norm[8]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "30b495d6e0ac3146434b0992ed826fedeb039fa6ca2d59872030e51531c49b3e",
+          "characters": 6999,
+          "sourcePosition": "/dokumente/children/14/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "14901c2108e9e568976b285ae44124b6951034be8d5da4e51a47a5079e644012",
+          "decision": "omit-table",
+          "reason": "ASCII grid/table or boxed multi-cell form. Omit the whole identified visual pre subtree, including text contained within that layout; adjacent source text outside it is retained.",
+          "sourceTreeSha256": "0d1134eda90d2777c88328f1591e52689225038c4c705a2218628aca28528cad"
+        }
+      ]
+    }
+  ],
+  "oldOriginalPagesAndCatalogsMustRemainImmutable": true,
+  "policy": "Omit only the42 explicitly reviewed source-bound visual/formula subtrees, never every pre. Preserve all other source nodes/leaves/attributes and source-position notices. Corrected processing snapshots do not assert new legal versions."
+}
