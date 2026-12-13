@@ -16,8 +16,11 @@ new_part=load(ROOT/'catalog-shards/de-20261213-batch2.json');assert new_part['to
 assert sha((ROOT/'catalog-shards/de-initial-20261213-batch1.json').read_bytes())=='67ccf15dcd9fa8b305767a181aa20021fbaa867e22f2634e3ea2eb9734c94943','Previously published catalog bytes must remain immutable'
 assert sha((ROOT/'catalog-shards/de-20261213-batch2.json').read_bytes())=='164504c67fa1aced9ff06b92c898c43b692cae35a88160261d2d30ea91ce2565','Previously published catalog bytes must remain immutable'
 latest=load(ROOT/'catalog-shards/de-20261213-batch3.json');assert latest['totalDocuments']==500 and latest['documents']==documents[600:1100]
+assert sha((ROOT/'catalog-shards/de-20261213-batch3.json').read_bytes())=='8040f088e7baeea84d4c88d577b8eedb188ad337873afbabf724bb1d71b815b1','Previously published third catalog bytes must remain immutable'
+fourth=load(ROOT/'catalog-shards/de-20261213-batch4.json');assert fourth['totalDocuments']==500 and fourth['documents']==documents[1100:1600]
 pages=list(ROOT.rglob('*.html'));assert len(pages)==len(documents)+5
 ids=set();versions=set();texts=set();canonical=set();links=0
+landing_html=[(ROOT/(prefix+'index.html')).read_text(encoding='utf-8') for prefix in ['','en/','zh/','es/','de/']]
 manifest=load(ROOT/'site-manifest.json');assert len(manifest['pages'])==len(pages)
 for page in pages:
     relative=page.relative_to(ROOT).as_posix();raw=page.read_bytes();html=raw.decode('utf-8');assert sha(raw)==manifest['pages'][relative]
@@ -44,26 +47,30 @@ for d in documents:
     assert d['id'] not in ids;ids.add(d['id'])
     version=(d['lawIdentifier'],d['revisionIdentifier']);assert version not in versions;versions.add(version)
     assert d['textSha256'] not in texts;texts.add(d['textSha256'])
-    assert d['country']=='DE' and d['documentLanguage']=='de' and d['kind'] in ['act','ordinance','official-notice','official-decree','ordinance-annex','statutory-bylaw']
+    assert d['country']=='DE' and d['documentLanguage']=='de' and d['kind'] in ['act','ordinance','official-notice','official-decree','ordinance-annex','statutory-bylaw','official-procedural-rule','official-procedural-annex','official-source-heading']
     assert d['canonicalUrl']==BASE+d['localPath'] and d['localPath']=='world-laws/'+d['id']+'.html'
     assert d['sourcePage']=='https://www.gesetze-im-internet.de/'+d['sourceSlug']+'/'
     assert d['sourceData']==d['sourcePage']+'xml.zip'
     assert d['effectiveDate'] is None and not d['authoritativePromulgatedOriginal'] and d['historicalEditionStatus']=='not-independently-resolved'
-    assert d['sourceReuseReview']['sourceSha256']==d['sourceSha256'] and d['sourceReuseReview']['policy']=='UrhG-5-1'
-    if d['kind'] in ['ordinance-annex','statutory-bylaw']:
+    assert d['sourceReuseReview']['sourceSha256']==d['sourceSha256']
+    if d['kind']=='official-source-heading':
+        assert d['sourceReuseReview']['policy']=='factual-bibliographic-data-only' and d['retainedStatutoryBodyNonWhitespaceCharacters']==0 and d['officialSourceExcerpt'] and d['underlyingFullTextPending']
+        assert 'no normative body' in (ROOT/d['localPath']).read_text(encoding='utf-8')
+    else:assert d['sourceReuseReview']['policy']=='UrhG-5-1'
+    if d['kind'] in ['official-procedural-rule','official-procedural-annex']:assert d['sourceLawTypeReview']['evidence']
+    if d['kind'] in ['ordinance-annex','statutory-bylaw','official-procedural-annex']:
         assert d['sourceLawTypeReview']['evidence'] and d['parentSourceRelationship']['sourcePage'].startswith('https://www.gesetze-im-internet.de/')
         assert d['parentSourceRelationship']['notice'] in (ROOT/d['localPath']).read_text(encoding='utf-8')
     html=(ROOT/d['localPath']).read_text(encoding='utf-8');body=load(ROOT/'content/bodies'/(d['id']+'.json'))['html']
     assert html.count(body)==1 and html.count('<article ')==1 and sha(body.encode('utf-8'))==d['structuredRendering']['htmlSha256']
-    for prefix in ['','en/','zh/','es/','de/']:
-        assert (ROOT/(prefix+'index.html')).read_text(encoding='utf-8').count('href="'+d['canonicalUrl']+'"')==1
+    for landing in landing_html:assert landing.count('href="'+d['canonicalUrl']+'"')==1
 locations=[x.text for x in ET.parse(ROOT/'sitemap.xml').findall('{*}url/{*}loc')]
 assert len(locations)==len(set(locations))<=50000 and set(locations)==canonical
 assert 'User-agent: *\nAllow: /' in (ROOT/'robots.txt').read_text(encoding='utf-8')
 private=0;leaves=0;omissions=0
 if len(sys.argv) in [2,3]:
     task=Path(sys.argv[1]).resolve();receipts=load(task/'source-receipts.json');review=load(task/'source-review.json')
-    assert review['passed'] and len(review['documents'])==500 and len(documents)==1100
+    assert review['passed'] and len(review['documents'])==500 and len(documents)==1600
     originals={r['slug']:r for r in receipts['documents']}
     reviewed={d['id']:{k:v for k,v in d.items() if k!='fragmentFile'} for d in review['documents']}
     selected=[d for d in documents if d['sourceSlug'] in originals]
