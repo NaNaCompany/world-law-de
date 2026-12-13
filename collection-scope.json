@@ -3,12 +3,12 @@
   "repository": "world-law-de",
   "publicBase": "https://nanalab.kr/world-law-de/",
   "counts": {
-    "localLawDocuments": 100,
-    "localHtmlPages": 105,
-    "localCanonicalPages": 105,
-    "sitemapUrls": 105
+    "localLawDocuments": 600,
+    "localHtmlPages": 605,
+    "localCanonicalPages": 605,
+    "sitemapUrls": 605
   },
-  "asOf": "2026-12-13T12:01:09.518034+00:00",
+  "asOf": "2026-12-13T12:37:45.316413+00:00",
   "languages": [
     "ko",
     "en",

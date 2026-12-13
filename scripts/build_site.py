@@ -14,6 +14,8 @@ initial_catalog_sha256='67ccf15dcd9fa8b305767a181aa20021fbaa867e22f2634e3ea2eb97
 assert initial_catalog_path.is_file() and sha(initial_catalog_path.read_bytes())==initial_catalog_sha256,'The initial catalog snapshot must remain immutable'
 initial_catalog=load(initial_catalog_path)
 assert initial_catalog['totalDocuments']==100 and initial_catalog['documents']==documents[:100],'Every initial source record must remain an unchanged prefix'
+new_shard=load(ROOT/'catalog-shards/de-20261213-batch2.json')
+assert new_shard['documents']==documents[100:600] and new_shard['totalDocuments']==500,'The separately reviewed500-record shard must remain exact'
 prefix=(ROOT/'templates/page-prefix.tpl').read_text(encoding='utf-8');suffix=(ROOT/'templates/page-suffix.tpl').read_text(encoding='utf-8')
 languages={'ko':('', '독일 법령'),'en':('en/','German legislation'),'zh':('zh/','德国法规'),'es':('es/','Legislación alemana'),'de':('de/','Deutsche Gesetze')}
 def page(title,canonical,lang,body):
