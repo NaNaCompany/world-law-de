@@ -16,6 +16,10 @@ initial_catalog=load(initial_catalog_path)
 assert initial_catalog['totalDocuments']==100 and initial_catalog['documents']==documents[:100],'Every initial source record must remain an unchanged prefix'
 new_shard=load(ROOT/'catalog-shards/de-20261213-batch2.json')
 assert new_shard['documents']==documents[100:600] and new_shard['totalDocuments']==500,'The separately reviewed500-record shard must remain exact'
+assert sha((ROOT/'catalog-shards/de-initial-20261213-batch1.json').read_bytes())=='67ccf15dcd9fa8b305767a181aa20021fbaa867e22f2634e3ea2eb9734c94943','Previously published catalog bytes must remain immutable'
+assert sha((ROOT/'catalog-shards/de-20261213-batch2.json').read_bytes())=='164504c67fa1aced9ff06b92c898c43b692cae35a88160261d2d30ea91ce2565','Previously published catalog bytes must remain immutable'
+latest_shard=load(ROOT/'catalog-shards/de-20261213-batch3.json')
+assert latest_shard['totalDocuments']==500 and latest_shard['documents']==documents[600:1100],'Latest reviewed500-record shard must remain exact'
 prefix=(ROOT/'templates/page-prefix.tpl').read_text(encoding='utf-8');suffix=(ROOT/'templates/page-suffix.tpl').read_text(encoding='utf-8')
 languages={'ko':('', '독일 법령'),'en':('en/','German legislation'),'zh':('zh/','德国法规'),'es':('es/','Legislación alemana'),'de':('de/','Deutsche Gesetze')}
 def page(title,canonical,lang,body):
@@ -26,7 +30,9 @@ for d in documents:
     assert d['documentLanguage']=='de' and d['repository']=='world-law-de' and d['canonicalUrl']==BASE+d['localPath']
     body=load(ROOT/'content/bodies'/(d['id']+'.json'))['html'].encode('utf-8');assert sha(body)==d['structuredRendering']['htmlSha256']
     details={'Source':d['sourcePage'],'Edition':d['revisionIdentifier'],'XML build date':d['sourceBuildDate'],'Retrieved':d['retrievedAt'],'Ausfertigung (execution, not commencement)':d['originalExecutionDate'],'Commencement':'Not independently resolved','Edition status':'Official-portal non-authentic consolidation; current/historical legal force not independently certified','Source XML SHA-256':d['sourceSha256'],'Retained text SHA-256':d['textSha256']}
-    metadata='<dl>'+''.join('<dt>'+escape(k)+'</dt><dd>'+('<a href="'+escape(v,quote=True)+'">Official source</a>' if k=='Source' else escape(v))+'</dd>' for k,v in details.items())+'</dl>'
+    if d.get('parentSourceRelationship'):
+        relation=d['parentSourceRelationship'];details['Parent source / adoption']=relation['sourcePage'];details['Current official related section']=relation['currentOfficialSectionUrl'];details['Parent relationship limits']=relation['notice']
+    metadata='<dl>'+''.join('<dt>'+escape(k)+'</dt><dd>'+('<a href="'+escape(v,quote=True)+'">Official source</a>' if k in ['Source','Parent source / adoption','Current official related section'] else escape(v))+'</dd>' for k,v in details.items())+'</dl>'
     article='<article lang="de" class="law-document"><p class="kind">'+escape(d['kind'])+'</p><h1>'+escape(d['title'])+'</h1><p class="scope">'+escape(d['versionLabel'])+'</p>'+metadata+body.decode('utf-8')+'</article>'
     footer='<footer><p>Partial unofficial text reproduction. Figures, tables, formulas, external files and source editorial notes are omitted at their source positions. Consult the full official source before relying on the text.</p><p class="attribution">Source: Gesetze im Internet (BMJV / BfJ). XML transformed into text by NaNa Law Library. Legislative wording: <a href="'+d['rightsUrl']+'">UrhG §5(1)</a>. Referenced private standards remain subject to §5(3). <a href="https://www.gesetze-im-internet.de/hinweise.html">Official edition and reuse guidance</a>. No government endorsement.</p><a href="'+BASE+'">German legislation</a> · <a href="https://nanalab.kr/world-law-portal/">World law portal</a></footer>'
     html=page(d['title'],d['canonicalUrl'],'de',article+footer)

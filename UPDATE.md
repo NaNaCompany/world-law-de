@@ -18,3 +18,9 @@
 -146,292 retained leaves independently projected and9,245 outermost excluded subtrees marked at exact source positions. One official-source heading/deletion-marker excerpt is expressly labelled; no missing wording reconstructed. Non-authentic consolidations, partial original-language reproduction; no national completeness/current-force claim.
 -Initial100 source records/catalog and existing law HTML preserved. The new500 records have a separate immutable catalog shard. Every generated HTML retains GA4, GTM/noscript, AdSense, Cloudflare, central book banner and local-preview CSP protection.
 -Exact Git/Pages/public HTTP proofs are separate required publication gates; source build alone is not deployment, human legal review, browser QA, ad delivery or indexing.
+
+## 2026-12-13 — Add500 reviewed German official snapshots
+
+- New metadata types: 133 act, 192 ordinance, 108 official-decree, 59 official-notice, 7 ordinance-annex, 1 statutory-bylaw. Actual source XML/ZIP, official citations, reuse, retained source tree, edition facts, global identifiers and separately hashed statutory bodies checked.82 initially unclassified forms and51 misleading cited-form title suggestions reviewed with exact source evidence.
+- 155647 retained leaves independently projected; 11777 excluded subtrees have exact-position notices. 8 heading/deletion-only or exclusion-empty sources visibly labelled; no missing text reconstructed. Separate annex/bylaw links preserve original titles and warn that parent-family links do not certify edition equality.
+- Previous600 original HTML/metadata and both immutable catalogs remain byte-identical. New500 source metadata has its own immutable catalog. Four publisher integrations, GTM noscript, central banner and local-preview guard remain on every HTML. Exact Git/Pages/HTTP proofs required separately; no national completeness, present force, human legal review or indexing guarantee.

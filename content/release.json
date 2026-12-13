@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-13T12:37:45.316413+00:00",
-  "sourceBatch": "20261213-batch2",
+  "asOf": "2026-12-13T13:30:10.721136+00:00",
+  "sourceBatch": "20261213-batch3",
   "officialInventoryEntries": 6155,
-  "selectedDocuments": 600,
-  "sourceReviewSha256": "f0fdc3f4580e1410c97424a6cc2cf4fab8e9b911a44706b749763ed764bc1f1c",
+  "selectedDocuments": 1100,
+  "sourceReviewSha256": "a68489dffbe5cabc5b871a0e42cb86e4d84ae321cfb3381176b0900bfc8be7bd",
   "firstBaseCommit": "0b0d89d724c7c536467b68baedcadc2900652658",
-  "previousPublishedCommit": "cb62e2a21b6cb53fa018f08874c08697384f7cbe"
+  "previousPublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b"
 }
