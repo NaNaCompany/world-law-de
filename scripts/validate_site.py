@@ -10,6 +10,8 @@ def load(p):return json.loads(p.read_text(encoding='utf-8-sig'))
 def sha(b):return hashlib.sha256(b).hexdigest()
 documents=load(ROOT/'content/documents.json')['documents'];assert documents
 assert load(ROOT/'additions-catalog.json')['documents']==load(ROOT/'document-manifest.json')['documents']==documents
+initial_path=ROOT/'catalog-shards/de-initial-20261213-batch1.json';assert sha(initial_path.read_bytes())=='67ccf15dcd9fa8b305767a181aa20021fbaa867e22f2634e3ea2eb9734c94943','Initial immutable source catalog changed'
+initial=load(initial_path);assert initial['totalDocuments']==100 and initial['documents']==documents[:100]
 pages=list(ROOT.rglob('*.html'));assert len(pages)==len(documents)+5
 ids=set();versions=set();texts=set();canonical=set();links=0
 manifest=load(ROOT/'site-manifest.json');assert len(manifest['pages'])==len(pages)
@@ -52,7 +54,7 @@ locations=[x.text for x in ET.parse(ROOT/'sitemap.xml').findall('{*}url/{*}loc')
 assert len(locations)==len(set(locations))<=50000 and set(locations)==canonical
 assert 'User-agent: *\nAllow: /' in (ROOT/'robots.txt').read_text(encoding='utf-8')
 private=0;leaves=0;omissions=0
-if len(sys.argv)==2:
+if len(sys.argv) in [2,3]:
     task=Path(sys.argv[1]).resolve();receipts=load(task/'source-receipts.json');review=load(task/'source-review.json')
     assert review['passed'] and len(review['documents'])==len(documents)==100
     originals={r['slug']:r for r in receipts['documents']}
@@ -76,5 +78,8 @@ if len(sys.argv)==2:
     except (AssertionError,json.JSONDecodeError):pass
     else:raise AssertionError('Corrupt source attributes accepted')
 result={'passed':True,'documents':len(documents),'htmlPages':len(pages),'sitemapUrls':len(locations),'internalLinksChecked':links,'privateSourcesRechecked':private,'retainedLeaves':leaves,'omittedSubtrees':omissions,'allFourPublisherTagsAndNoscript':True,'localGuardBeforeNetworkScripts':True,'corruptTextAndAttributesRejected':bool(private),'nationalCompletenessCertified':False,'legalForceCertified':False}
-if len(sys.argv)==2:(Path(sys.argv[1])/'source-check.json').write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8',newline='\n')
+if len(sys.argv) in [2,3]:
+    evidence=Path(sys.argv[2]).resolve() if len(sys.argv)==3 else Path(sys.argv[1]).resolve()
+    assert evidence.is_relative_to(ROOT.parent/'.tools'),'Keep private validation evidence outside the public repository'
+    (evidence/'source-check.json').write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8',newline='\n')
 print(json.dumps(result))

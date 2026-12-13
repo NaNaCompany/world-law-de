@@ -8,6 +8,12 @@ def save(p,v):p.write_text(json.dumps(v,ensure_ascii=False,indent=2)+'\n',encodi
 def sha(b):return hashlib.sha256(b).hexdigest()
 registry=load(ROOT/'content/documents.json');documents=registry['documents'];release=load(ROOT/'content/release.json')
 assert len(documents)==registry['totalDocuments'] and len({d['id'] for d in documents})==len(documents)
+# The parent pins this first100-record snapshot. Never replace its bytes during expansion.
+initial_catalog_path=ROOT/'catalog-shards/de-initial-20261213-batch1.json'
+initial_catalog_sha256='67ccf15dcd9fa8b305767a181aa20021fbaa867e22f2634e3ea2eb9734c94943'
+assert initial_catalog_path.is_file() and sha(initial_catalog_path.read_bytes())==initial_catalog_sha256,'The initial catalog snapshot must remain immutable'
+initial_catalog=load(initial_catalog_path)
+assert initial_catalog['totalDocuments']==100 and initial_catalog['documents']==documents[:100],'Every initial source record must remain an unchanged prefix'
 prefix=(ROOT/'templates/page-prefix.tpl').read_text(encoding='utf-8');suffix=(ROOT/'templates/page-suffix.tpl').read_text(encoding='utf-8')
 languages={'ko':('', '독일 법령'),'en':('en/','German legislation'),'zh':('zh/','德国法规'),'es':('es/','Legislación alemana'),'de':('de/','Deutsche Gesetze')}
 def page(title,canonical,lang,body):

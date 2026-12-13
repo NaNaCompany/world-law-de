@@ -5,3 +5,9 @@
 -Only legislative wording under UrhG §5(1) and factual identifiers reused. Private referenced standards, commentary, logos/media and unclear supplements excluded; no blanket license claim over portal/design/DTD/database material.
 -All generated HTML uses the existing law template with GA4, GTM plus noscript, AdSense, Cloudflare and central book loader. Local CSP guard precedes network integrations. No user inputs collected.
 -Commit, exact Pages build and HTTP artifact proofs are required separately before reporting deployment. No human legal review, national completeness, current legal-force, indexing or actual ad-delivery guarantee.
+
+## 2026-12-13 — Freeze the first100 source records for safe expansion
+
+- Added `catalog-shards/de-initial-20261213-batch1.json` as an exact byte copy of the already verified initial catalog (SHA-256 `67ccf15dcd9fa8b305767a181aa20021fbaa867e22f2634e3ea2eb9734c94943`). All existing original pages, metadata, source observations, publisher snippets, sitemap URLs and law counts remain unchanged.
+- Builder and validator require this immutable asset and exact initial100-record prefix before accepting future additions. Private evidence can be written to a separate batch directory without overwriting completed receipts.
+- Parent URL migration must be deployed and verified before the mutable current catalog may grow. No new legal content or national-completeness claim in this storage preparation.

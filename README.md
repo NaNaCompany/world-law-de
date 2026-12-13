@@ -18,3 +18,5 @@ Collection counts do not establish national completeness or current legal force.
 
 
 Build: `python scripts/build_site.py`; checks: `python scripts/validate_site.py`. Source XML and ZIP receipts remain outside this public repository. Public metadata records immutable source hashes, XML build dates, actual retrieval times and source URLs; `Ausfertigung` is not reported as commencement. Rebuilds preserve all original snapshot pages and publisher integrations.
+
+The initial100-record catalog is permanently preserved at `catalog-shards/de-initial-20261213-batch1.json`. Its exact bytes and source-record prefix are checked on every build. Future metadata uses separately verified immutable catalog shards; consumers must retain earlier catalog pins.
