@@ -3,12 +3,10 @@
 Country repository for original-language German legislation, connected to the
 [NaNa Law Library](https://nanalab.kr/world-law-portal/).
 
-This repository is being prepared. No legal documents have been published from
-this repository yet. The existing portal remains available at its current URLs.
+This repository contains100 selected official-source German legislative snapshots:28 acts,70 ordinances and2 official notices. The official portal supplies non-authentic consolidated versions. This is a partial text archive; national completeness, present legal force and authoritative promulgation are not certified.
 
 New documents will be grouped by their verified official legal type. German acts
-and regulations will retain their original titles and text. No translation of
-legislation, PDF downloads, images, OCR, or private legal commentary is provided.
+and regulations will retain their original titles and text. Original German wording is retained; interfaces do not translate it. PDF downloads, images, OCR and private legal commentary are not provided. Separate machine translations, when available, remain in their own repositories.
 
 Each published document must identify its official source, edition, scope,
 reuse basis, applicable conditions, and transformation notice. Original legal
@@ -17,3 +15,6 @@ blanket licence over third-party material.
 
 Only independently checked, explicitly approved source batches may be published.
 Collection counts do not establish national completeness or current legal force.
+
+
+Build: `python scripts/build_site.py`; checks: `python scripts/validate_site.py`. Source XML and ZIP receipts remain outside this public repository. Public metadata records immutable source hashes, XML build dates, actual retrieval times and source URLs; `Ausfertigung` is not reported as commencement. Rebuilds preserve all original snapshot pages and publisher integrations.

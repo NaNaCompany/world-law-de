@@ -1,0 +1,80 @@
+"""Validate every generated route and independently reproject the private official XML."""
+from pathlib import Path
+from urllib.parse import urljoin,urlsplit,unquote
+from html.parser import HTMLParser
+from collections import Counter
+import hashlib,json,re,sys,xml.etree.ElementTree as ET
+from source_projection import render,verify_projection,xml_tree
+ROOT=Path(__file__).resolve().parents[1];BASE='https://nanalab.kr/world-law-de/'
+def load(p):return json.loads(p.read_text(encoding='utf-8-sig'))
+def sha(b):return hashlib.sha256(b).hexdigest()
+documents=load(ROOT/'content/documents.json')['documents'];assert documents
+assert load(ROOT/'additions-catalog.json')['documents']==load(ROOT/'document-manifest.json')['documents']==documents
+pages=list(ROOT.rglob('*.html'));assert len(pages)==len(documents)+5
+ids=set();versions=set();texts=set();canonical=set();links=0
+manifest=load(ROOT/'site-manifest.json');assert len(manifest['pages'])==len(pages)
+for page in pages:
+    relative=page.relative_to(ROOT).as_posix();raw=page.read_bytes();html=raw.decode('utf-8');assert sha(raw)==manifest['pages'][relative]
+    expected=BASE+(relative.removesuffix('index.html') if relative.endswith('index.html') else relative)
+    assert re.findall(r'<link\b[^>]*rel="canonical"[^>]*href="([^"]+)"',html)==[expected]
+    assert expected not in canonical;canonical.add(expected)
+    for tag in ['adsense','gtm','ga4-loader','ga4-config','gtm-noscript','cloudflare-fallback']:
+        assert html.count('data-nana-publisher="'+tag+'"')==1,(relative,tag)
+    for token in ['GTM-NV2WWQXB','G-2ZYSF0173P','ca-pub-9767176956440077','9f3423bb0d034d91bbe1a12afeff2429','https://nanalab.kr/src_cdn/banner/astra.js','https://nanalab.kr/apps/']:
+        assert token in html,(relative,token)
+    guard=html.index('data-nana-local-guard');assert guard<html.index('https://nanalab.kr/src_cdn/banner/astra.js') and guard<html.index('data-nana-publisher="adsense"')
+    assert all(value in html[:html.index('data-nana-publisher="adsense"')] for value in ['localhost','127','file:','Content-Security-Policy','connect-src'])
+    assert not re.search(r'<(?:img|svg|picture|table|math|object|embed|video|audio|canvas)\b',html,re.I)
+    assert not re.search(r'<meta[^>]+name="(?:robots|googlebot)"[^>]+content="[^"]*noindex',html,re.I)
+    assert '\ufffd' not in html
+    for article in re.findall(r'<article\b[^>]*>(.*?)</article>',html,re.S):
+        assert not re.search(r'<script\b|\son[a-z]+\s*=|(?:href|src)="(?:javascript|data):',article,re.I)
+    for href in re.findall(r'(?:href|src)="([^"]+)"',html):
+        u=urlsplit(urljoin(expected,href.replace('&amp;','&')))
+        if u.netloc=='nanalab.kr' and u.path.startswith('/world-law-de/'):
+            path=unquote(u.path[len('/world-law-de/'):]);path+='index.html' if not path or path.endswith('/') else ''
+            assert (ROOT/path).is_file(),(relative,path);links+=1
+for d in documents:
+    assert d['id'] not in ids;ids.add(d['id'])
+    version=(d['lawIdentifier'],d['revisionIdentifier']);assert version not in versions;versions.add(version)
+    assert d['textSha256'] not in texts;texts.add(d['textSha256'])
+    assert d['country']=='DE' and d['documentLanguage']=='de' and d['kind'] in ['act','ordinance','official-notice']
+    assert d['canonicalUrl']==BASE+d['localPath'] and d['localPath']=='world-laws/'+d['id']+'.html'
+    assert d['sourcePage']=='https://www.gesetze-im-internet.de/'+d['sourceSlug']+'/'
+    assert d['sourceData']==d['sourcePage']+'xml.zip'
+    assert d['effectiveDate'] is None and not d['authoritativePromulgatedOriginal'] and d['historicalEditionStatus']=='not-independently-resolved'
+    assert d['sourceReuseReview']['sourceSha256']==d['sourceSha256'] and d['sourceReuseReview']['policy']=='UrhG-5-1'
+    html=(ROOT/d['localPath']).read_text(encoding='utf-8');body=load(ROOT/'content/bodies'/(d['id']+'.json'))['html']
+    assert html.count(body)==1 and html.count('<article ')==1 and sha(body.encode('utf-8'))==d['structuredRendering']['htmlSha256']
+    for prefix in ['','en/','zh/','es/','de/']:
+        assert (ROOT/(prefix+'index.html')).read_text(encoding='utf-8').count('href="'+d['canonicalUrl']+'"')==1
+locations=[x.text for x in ET.parse(ROOT/'sitemap.xml').findall('{*}url/{*}loc')]
+assert len(locations)==len(set(locations))<=50000 and set(locations)==canonical
+assert 'User-agent: *\nAllow: /' in (ROOT/'robots.txt').read_text(encoding='utf-8')
+private=0;leaves=0;omissions=0
+if len(sys.argv)==2:
+    task=Path(sys.argv[1]).resolve();receipts=load(task/'source-receipts.json');review=load(task/'source-review.json')
+    assert review['passed'] and len(review['documents'])==len(documents)==100
+    originals={r['slug']:r for r in receipts['documents']}
+    for d in documents:
+        r=originals[d['sourceSlug']];raw=(task/'sources'/d['sourceSlug']/r['xml']['file']).read_bytes();assert sha(raw)==d['sourceSha256']==r['xml']['sha256']
+        assert d['retrievedAt']==r['retrievedAt'] and sha((task/'sources'/d['sourceSlug']/r['zip']['file']).read_bytes())==d['archiveSha256']
+        source=ET.fromstring(raw);tree=xml_tree(source);body=load(ROOT/'content/bodies'/(d['id']+'.json'))['html']
+        generated,text,structure,excluded=render(tree,d['sourcePage']);proof=verify_projection(tree,body)
+        assert generated==body and structure==d['structuredRendering'] and excluded==d['omissions'] and proof==d['projection']
+        assert d['title']==''.join(source.find('norm/metadaten/langue').itertext()) and d['sourceBuildDate']==source.attrib['builddate']
+        assert d['originalExecutionDate']==source.findtext('norm/metadaten/ausfertigung-datum')
+        leaves+=proof['retainedLeaves'];omissions+=proof['outermostOmissions'];private+=1
+    # A text mutation and source-attribute mutation must each fail independent projection.
+    d=documents[0];raw=(task/'sources'/d['sourceSlug']/'source.xml').read_bytes();tree=xml_tree(ET.fromstring(raw));fragment=load(ROOT/'content/bodies'/(d['id']+'.json'))['html']
+    mutated,n=re.subn(r'(<span data-dl="\d+">)',r'\1CORRUPTED',fragment,count=1);assert n==1
+    try:verify_projection(tree,mutated)
+    except AssertionError:pass
+    else:raise AssertionError('Corrupt statutory text accepted')
+    mutated=fragment.replace('data-da="','data-da="CORRUPTED',1)
+    try:verify_projection(tree,mutated)
+    except (AssertionError,json.JSONDecodeError):pass
+    else:raise AssertionError('Corrupt source attributes accepted')
+result={'passed':True,'documents':len(documents),'htmlPages':len(pages),'sitemapUrls':len(locations),'internalLinksChecked':links,'privateSourcesRechecked':private,'retainedLeaves':leaves,'omittedSubtrees':omissions,'allFourPublisherTagsAndNoscript':True,'localGuardBeforeNetworkScripts':True,'corruptTextAndAttributesRejected':bool(private),'nationalCompletenessCertified':False,'legalForceCertified':False}
+if len(sys.argv)==2:(Path(sys.argv[1])/'source-check.json').write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8',newline='\n')
+print(json.dumps(result))

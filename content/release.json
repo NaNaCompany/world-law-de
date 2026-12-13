@@ -1,0 +1,8 @@
+{
+  "asOf": "2026-12-13T12:01:09.518034+00:00",
+  "sourceBatch": "20261213-batch1",
+  "officialInventoryEntries": 6155,
+  "selectedDocuments": 100,
+  "sourceReviewSha256": "2a077b038e4d7674c91aae2846e3a5ff635c6fe351050e289063f973dc8f1266",
+  "firstBaseCommit": "0b0d89d724c7c536467b68baedcadc2900652658"
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "repository": "world-law-de",
+  "publicBase": "https://nanalab.kr/world-law-de/",
+  "counts": {
+    "localLawDocuments": 100,
+    "localHtmlPages": 105,
+    "localCanonicalPages": 105,
+    "sitemapUrls": 105
+  },
+  "asOf": "2026-12-13T12:01:09.518034+00:00",
+  "languages": [
+    "ko",
+    "en",
+    "zh",
+    "es",
+    "de"
+  ],
+  "languagePaths": {
+    "ko": "",
+    "en": "en/",
+    "zh": "zh/",
+    "es": "es/",
+    "de": "de/"
+  },
+  "scope": "Selected official-portal non-authentic consolidated legislative wording. Original German text, partial reproduction; no completeness, current legal-force or indexing certification.",
+  "textOnly": true,
+  "pdfsProvided": false,
+  "imagesProvided": false,
+  "machineTranslation": false,
+  "allFourPublisherIntegrationsInEveryHTML": true,
+  "localPreviewGuardBeforeIntegrations": true,
+  "sharedBookBanner": "https://nanalab.kr/src_cdn/banner/astra.js",
+  "sourceInventoryEntriesAtObservation": 6155
+}
